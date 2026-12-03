@@ -4,13 +4,13 @@
 
 To get to know both countries better, besides exploring the other sections of this site, visit the [Australian Culture](https://australianculture.biblioverse.org/) and [Brazilian Culture](https://brazilianculture.biblioverse.org/) projects.
 
-Other language: [Conteúdo completo em português](https://brasileirosnaaustralia.biblioverse.org/llms-full.txt). Updated 30 November 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Other language: [Conteúdo completo em português](https://brasileirosnaaustralia.biblioverse.org/llms-full.txt). Updated 4 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
 Brazilians creating content about life in Australia and, under the Australians filter, a few Aussies with a Brazilian heart. Filter by city, content type or who's behind it; a creator can show up under more than one type. Tap a ticket to open their profile and find people to inspire you!
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#criadores
+Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
 ### Sydney (118)
 
@@ -639,7 +639,7 @@ Want your name taken off the list, changed your social media link or moved city?
 
 Agencies that specialise in Australia, in alphabetical order. Before you sign anything, compare prices, ask for references and check that the school is registered on CRICOS.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#agencias
+Link: https://brasileirosnaaustralia.biblioverse.org/en/agencies/
 
 - [2U Study](https://www.instagram.com/2ustudy.au/) @2ustudy.au: Australia focus
 - [360 Degree Agency](https://www.instagram.com/360degree.agency/) @360degree.agency: Australia focus
@@ -721,7 +721,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#agencias
 
 The local's survival kit: the apps and services the community uses every day, and the accounts that help you get to know the country.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#apps
+Link: https://brasileirosnaaustralia.biblioverse.org/en/apps-and-accounts/
 
 ### Apps and services
 
@@ -1119,7 +1119,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#apps
 
 The essentials to know before you arrive: geography, people, government, economy, nature and sport, with up-to-date official data.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#fatos
+Link: https://brasileirosnaaustralia.biblioverse.org/en/australia-facts/
 
 ### Key numbers
 
@@ -1237,6 +1237,7 @@ Australia co-hosted the record-breaking 2023 FIFA Women's World Cup with New Zea
 25. Launceston (TAS): 71,788
 
 "Greater" means the metropolitan area (Greater Capital City Statistical Area), which includes the suburbs and neighbouring areas that work as part of the same city, such as Logan and Redcliffe in Brisbane.
+
 ### Sources
 
 - [DFAT: About Australia](https://www.dfat.gov.au/about-australia)
@@ -1259,7 +1260,7 @@ Australia co-hosted the record-breaking 2023 FIFA Women's World Cup with New Zea
 
 The eight capitals plus four of the biggest cities (Gold Coast, Sunshine Coast, Geelong and Wollongong) side by side: rent, weather, jobs, the Brazilian community and regional visa perks. Answer four questions and see which ones suit you best.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#cidades
+Link: https://brasileirosnaaustralia.biblioverse.org/en/which-city/
 
 ### Sydney (SYD · NSW)
 
@@ -1394,6 +1395,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#cidades
 - Good for: anyone focused on the path to residency
 
 A room in a share house usually costs a lot less than a whole unit. To work out your full budget, use the [official Study Australia cost of living calculator](https://costofliving.studyaustralia.gov.au/) and compare everyday prices on [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Australia).
+
 ### Sources
 
 - [Domain: Rent Report, June 2026](https://www.domain.com.au/research/rental-report/june-2026/)
@@ -1408,7 +1410,7 @@ A room in a share house usually costs a lot less than a whole unit. To work out 
 
 In the order things happen, from Brazil to your first car. Figures checked in October 2026. Rules change, so always double-check on the official website.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#guia
+Link: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/
 
 ### 1. Before you fly
 
@@ -1629,7 +1631,7 @@ _Keep them in your phone_
 
 Short answers based on the guide above. Figures checked in October 2026; rules change, so confirm on the official website.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#faq
+Link: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/#faq
 
 ### How much does an Australian student visa cost?
 
@@ -1675,7 +1677,7 @@ According to the ABS, around 74,000 Australian residents were born in Brazil (Ju
 
 Everyday Aussie slang and terms, with meanings in English and Portuguese. Based on the [Austrália Para Todos dictionary](https://australiaparatodos.wordpress.com/2025/01/29/dicionario-de-termos-e-girias-australianas/) (in Portuguese).
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#dicionario
+Link: https://brasileirosnaaustralia.biblioverse.org/en/slang/
 
 - **Ambo**: Ambulance
 - **Ankle-biter**: Small child
@@ -1820,13 +1822,15 @@ Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#dicionario
 
 Julio's short videos about Australia for Brazilians: comparisons, fun facts and the stuff nobody tells you before the move. Tap to watch on Instagram (videos are in Portuguese).
 
-Link: https://brasileirosnaaustralia.biblioverse.org/?lang=en#reels
+Link: https://brasileirosnaaustralia.biblioverse.org/en/videos/
 
 - [Socceroos vs Brazil](https://www.instagram.com/sencientista/reel/Dd9DRY-hVZw/)
 - [Is the Australian dream over?](https://www.instagram.com/gdayjulio/reel/DePWP-aCcGW/)
 - [Living abroad changes you](https://www.instagram.com/p/DeT9oU4iRog/)
 
 ## About
+
+Link: https://brasileirosnaaustralia.biblioverse.org/en/about/
 
 Who made this site: Julio Cesar Prava. Graphic designer and content creator. A Brazilian studying in Brisbane.
 

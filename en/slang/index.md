@@ -1,0 +1,152 @@
+# Aussie slang dictionary · Brazilians in Australia
+
+> 138 everyday Australian slang words and terms, from arvo to servo, with their meaning in English and Portuguese.
+
+URL: https://brasileirosnaaustralia.biblioverse.org/en/slang/
+Other language: https://brasileirosnaaustralia.biblioverse.org/girias/index.md
+Updated 4 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+
+## Aussie slang dictionary
+
+Everyday Aussie slang and terms, with meanings in English and Portuguese. Based on the [Austrália Para Todos dictionary](https://australiaparatodos.wordpress.com/2025/01/29/dicionario-de-termos-e-girias-australianas/) (in Portuguese).
+
+Link: https://brasileirosnaaustralia.biblioverse.org/en/slang/
+
+- **Ambo**: Ambulance
+- **Ankle-biter**: Small child
+- **Arro**: Arrogant
+- **Arvo**: Afternoon
+- **Aussie**: Australian
+- **Aussie salute**: Waving a hand to swat away flies
+- **Avo**: Avocado
+- **Awks**: Awkward
+- **Barbie / Barby**: Barbecue
+- **Bathers**: Swimsuit
+- **Berko**: Someone who gets angry for no apparent reason
+- **Bevvies**: Drinks
+- **Bikkie**: Biscuit
+- **Bizzo**: Business
+- **Bloke**: Man
+- **Bloody oath**: Of course, complete agreement
+- **Blotto**: Very drunk
+- **Bludger**: Someone who is lazy
+- **Bogan**: An uncouth or unsophisticated person
+- **Bogan chic**: A mix of bogan style with fancy, fashionable things
+- **Bottle-o**: Bottle shop, liquor store
+- **Brekkie / Brekky**: Breakfast
+- **Brolly**: Umbrella
+- **Cabbie**: Taxi driver
+- **Cactus**: An unpleasant, obnoxious person; also something broken
+- **Chewie**: Chewing gum
+- **Chockers**: Completely full
+- **Chokkie**: Chocolate
+- **Chook**: Chicken
+- **Chrissie**: Christmas
+- **Chuck**: Throw
+- **Chuck on**: Put on
+- **Chunder**: Throw up
+- **Clanger**: An inappropriate comment
+- **Coldie**: A nice, cold beer
+- **Cossies**: Swimmers, swimming costume
+- **Crack on**: Let's get started, keep going
+- **Crook**: Sick
+- **Cunt**: Fool (very offensive, though mates may use it affectionately)
+- **Cuppa**: A cup of tea or coffee
+- **D'ya**: Do you
+- **Daggy**: Uncool, unfashionable
+- **Dead horse**: Tomato sauce
+- **Defo**: Definitely
+- **Devo**: Devastated, upset
+- **Docos**: Documentaries
+- **Dog's eye**: Meat pie
+- **Drongo**: Idiot
+- **Dunny**: Toilet
+- **Durry / Duzza**: Cigarette
+- **Eshays**: Young troublemakers, often from the outer suburbs
+- **Esky**: A portable cooler
+- **Fair dinkum**: Genuine, real
+- **Feed**: Meal
+- **Footy / Footie**: Football (AFL or rugby league)
+- **G'day**: Hello, good day
+- **Galah**: A foolish person
+- **Goldie**: $1 or $2 coin
+- **Good on ya**: Good job, well done
+- **Gorge**: Gorgeous
+- **Grog**: Alcohol
+- **Grouse**: Great, excellent
+- **Hard yakka**: Hard work
+- **Have a crack**: Give it a try
+- **Heaps**: A lot
+- **Hoon**: A reckless driver
+- **Hooroo**: Goodbye
+- **Hospo**: Hospitality (cafés, bars and restaurants)
+- **Idiot box**: Television
+- **Jocks**: Underwear
+- **Joey**: Baby kangaroo
+- **Juice**: Petrol
+- **Kanga**: Kangaroo
+- **Knackered**: Tired
+- **Layabout**: A lazy person
+- **Lippie**: Lipstick
+- **Littlies**: Small children
+- **Lobster**: $20 note
+- **Lolly**: Sweet, candy
+- **Macca's**: McDonald's
+- **Mate**: Friend
+- **Minny**: Minute
+- **Moolah**: Money
+- **Mozzie**: Mosquito
+- **Mundy**: Monday
+- **Mushies**: Mushrooms
+- **Nana**: Banana
+- **Narky**: Grumpy, moody
+- **No drama**: No problem
+- **No wozzas**: No worries
+- **Noah**: Shark (from "Noah's ark")
+- **Nuke**: To microwave something
+- **On the piss**: Out drinking a lot
+- **Oz**: Australia
+- **Ozzie**: Aussie
+- **Pineapple**: $50 note
+- **Pissed**: Very drunk
+- **Polly**: Politician
+- **Pommie / Pom**: Person from the UK
+- **Port**: Suitcase or school bag
+- **Prawn**: Someone who's had a bit too much to drink
+- **Preggers**: Pregnant
+- **Pressie**: Present, gift
+- **Ranga**: Redhead
+- **Reckon**: To think, to believe ("I reckon...")
+- **Rego**: Car registration
+- **Righto**: OK, all right
+- **Ripper**: Awesome
+- **Roomie**: Roommate
+- **Rubbish**: Garbage, trash
+- **Sambo / Sammie / Sanga / Sanger**: Sandwich
+- **Schoolies**: Celebration week for school leavers
+- **Servo**: Service station, petrol station
+- **Smoko**: A short break from work
+- **Snag**: Sausage
+- **Stick**: Surfboard
+- **Stickybeak**: A nosy person
+- **Stirrer**: Someone who deliberately causes trouble
+- **Straya**: Australia
+- **Stubby**: A small bottle of beer
+- **Sundy**: Sunday
+- **Sunnies**: Sunglasses
+- **Ta**: Thank you
+- **Thongs**: Flip-flops
+- **Ticker**: Heart
+- **Tinny**: Can of beer; also a small aluminium boat
+- **Toddler**: A small child aged 1 to 3
+- **Togs**: Swimwear
+- **Tot**: A baby, toddler
+- **Truckie**: Truck driver
+- **Tucker**: Food
+- **Ute**: Utility vehicle, pick-up
+- **Wadyasay**: What did you say?
+- **Wee**: Pee
+- **Woofa**: Dog
+- **Ya**: You
+- **Yonks**: A long time
+- **Zonked**: Exhausted

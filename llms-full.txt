@@ -4,13 +4,13 @@
 
 Para conhecer melhor os dois países, além de explorar as outras seções deste site, visite os projetos [Cultura Australiana](https://australianculture.biblioverse.org/pt/) e [Cultura Brasileira](https://brazilianculture.biblioverse.org/pt/).
 
-Outra língua: [Full content in English](https://brasileirosnaaustralia.biblioverse.org/llms-full-en.txt). Atualizado em 30 de novembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Outra língua: [Full content in English](https://brasileirosnaaustralia.biblioverse.org/llms-full-en.txt). Atualizado em 4 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Criadores
 
 Brasileiros que criam conteúdo sobre a vida na Austrália e, no filtro Australianos, alguns australianos de coração brasileiro. Filtre por cidade, tipo de conteúdo ou quem cria, lembrando que um mesmo criador pode aparecer em mais de um tipo. Toque no bilhete para abrir o perfil e encontre gente para se inspirar!
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#criadores
+Link: https://brasileirosnaaustralia.biblioverse.org/
 
 ### Sydney (118)
 
@@ -639,7 +639,7 @@ Quer tirar seu nome da lista, trocou o link da rede social ou mudou de cidade? P
 
 Agências com foco em Austrália, em ordem alfabética. Antes de fechar, compare preços, peça referências e confirme que a escola está no CRICOS.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#agencias
+Link: https://brasileirosnaaustralia.biblioverse.org/agencias/
 
 - [2U Study](https://www.instagram.com/2ustudy.au/) @2ustudy.au: foco na Austrália
 - [360 Degree Agency](https://www.instagram.com/360degree.agency/) @360degree.agency: foco na Austrália
@@ -721,7 +721,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/#agencias
 
 O kit de quem mora aqui: os apps e serviços que a comunidade usa no dia a dia e os perfis que ajudam a entender o país.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#apps
+Link: https://brasileirosnaaustralia.biblioverse.org/apps-e-perfis/
 
 ### Apps e serviços
 
@@ -1119,7 +1119,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/#apps
 
 O essencial para conhecer o país antes de chegar: geografia, gente, governo, economia, natureza e esporte, com dados oficiais atualizados.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#fatos
+Link: https://brasileirosnaaustralia.biblioverse.org/conheca-a-australia/
 
 ### Números
 
@@ -1237,6 +1237,7 @@ O país coorganizou com a Nova Zelândia a Copa do Mundo de Futebol Feminino de 
 25. Launceston (TAS): 71.788
 
 * "Grande" indica a região metropolitana (Greater Capital City Statistical Area), que inclui subúrbios e cidades vizinhas que funcionam como parte da mesma metrópole, como Logan e Redcliffe em Brisbane.
+
 ### Fontes
 
 - [DFAT: About Australia](https://www.dfat.gov.au/about-australia)
@@ -1259,7 +1260,7 @@ O país coorganizou com a Nova Zelândia a Copa do Mundo de Futebol Feminino de 
 
 As oito capitais e mais quatro das maiores cidades (Gold Coast, Sunshine Coast, Geelong e Wollongong) lado a lado: aluguel, clima, emprego, comunidade brasileira e vantagem para visto regional. Responda quatro perguntas e veja quais combinam mais com você.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#cidades
+Link: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 
 ### Sydney (SYD · NSW)
 
@@ -1394,6 +1395,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/#cidades
 - Bom para: quem prioriza o caminho para a residência
 
 Quarto em casa compartilhada costuma custar bem menos que o apartamento inteiro. Para montar seu orçamento completo, use a [calculadora oficial do Study Australia](https://costofliving.studyaustralia.gov.au/) e compare itens do dia a dia no [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Australia).
+
 ### Fontes
 
 - [Domain: Rent Report, June 2026](https://www.domain.com.au/research/rental-report/june-2026/)
@@ -1408,7 +1410,7 @@ Quarto em casa compartilhada costuma custar bem menos que o apartamento inteiro.
 
 Na ordem em que as coisas acontecem, do Brasil até o primeiro carro. Valores conferidos em outubro de 2026. Regras mudam: confirme sempre no site oficial.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#guia
+Link: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/
 
 ### 1. Antes de embarcar
 
@@ -1629,7 +1631,7 @@ _Guarde no celular_
 
 Respostas curtas com base no guia acima. Valores conferidos em outubro de 2026; regras mudam, confirme no site oficial.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#faq
+Link: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/#faq
 
 ### Quanto custa o visto de estudante para a Austrália?
 
@@ -1675,7 +1677,7 @@ Segundo o ABS, cerca de 74 mil moradores da Austrália nasceram no Brasil (junho
 
 Gírias e termos australianos do dia a dia, com o significado em português e em inglês. Baseado no [dicionário do Austrália Para Todos](https://australiaparatodos.wordpress.com/2025/01/29/dicionario-de-termos-e-girias-australianas/).
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#dicionario
+Link: https://brasileirosnaaustralia.biblioverse.org/girias/
 
 - **Ambo**: Ambulância (Ambulance)
 - **Ankle-biter**: Criança pequena (Small child)
@@ -1820,13 +1822,15 @@ Link: https://brasileirosnaaustralia.biblioverse.org/#dicionario
 
 Vídeos curtos do Julio sobre a Austrália para brasileiros: comparações, curiosidades e o que ninguém conta antes da mudança. Toque para assistir no Instagram.
 
-Link: https://brasileirosnaaustralia.biblioverse.org/#reels
+Link: https://brasileirosnaaustralia.biblioverse.org/videos/
 
 - [Socceroos vs Brazil](https://www.instagram.com/sencientista/reel/Dd9DRY-hVZw/)
 - [O sonho australiano acabou?](https://www.instagram.com/gdayjulio/reel/DePWP-aCcGW/)
 - [Morar fora muda a gente](https://www.instagram.com/p/DeT9oU4iRog/)
 
 ## Sobre
+
+Link: https://brasileirosnaaustralia.biblioverse.org/sobre/
 
 Quem criou este site: Julio Cesar Prava. Designer gráfico e criador de conteúdo. Brasileiro fazendo intercâmbio em Brisbane.
 
