@@ -1,6 +1,6 @@
 # Creators · Brazilians in Australia
 
-> A directory of 567 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 568 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
@@ -439,7 +439,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Study abroad tips
 
-### City to be confirmed (194)
+### City to be confirmed (195)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Personal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Personal
@@ -448,6 +448,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Aline Rocha](https://www.instagram.com/__alinerocha___/) @__alinerocha___: Personal
 - [Aline Sales](https://www.instagram.com/alinesallesvet/) @alinesallesvet: Personal
 - [Alisson Lima](https://www.instagram.com/lissonlima/) @lissonlima: Personal
+- [Altemira Schliebe](https://www.instagram.com/altemiraschliebe/) @altemiraschliebe: Personal
 - [Aly Schneider](https://www.instagram.com/alydenes.digital/) @alydenes.digital: Work
 - [Amanda Cantinelli Paiva](https://www.instagram.com/acantinelli/) @acantinelli: Personal
 - [Amanda Paixão](https://www.instagram.com/amandaspx/) @amandaspx: Personal

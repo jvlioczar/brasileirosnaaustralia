@@ -1,6 +1,6 @@
 # Criadores · Brasileiros na Austrália
 
-> Diretório com 567 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
+> Diretório com 568 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/index.md
@@ -439,7 +439,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Dicas de intercâmbio
 
-### Cidade indefinida (194)
+### Cidade indefinida (195)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Perfil pessoal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Perfil pessoal
@@ -448,6 +448,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Aline Rocha](https://www.instagram.com/__alinerocha___/) @__alinerocha___: Perfil pessoal
 - [Aline Sales](https://www.instagram.com/alinesallesvet/) @alinesallesvet: Perfil pessoal
 - [Alisson Lima](https://www.instagram.com/lissonlima/) @lissonlima: Perfil pessoal
+- [Altemira Schliebe](https://www.instagram.com/altemiraschliebe/) @altemiraschliebe: Perfil pessoal
 - [Aly Schneider](https://www.instagram.com/alydenes.digital/) @alydenes.digital: Trabalho
 - [Amanda Cantinelli Paiva](https://www.instagram.com/acantinelli/) @acantinelli: Perfil pessoal
 - [Amanda Paixão](https://www.instagram.com/amandaspx/) @amandaspx: Perfil pessoal
