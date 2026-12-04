@@ -4,7 +4,7 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/conheca-a-australia/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/australia-facts/index.md
-Atualizado em 4 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 5 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Fatos sobre a Austrália
 

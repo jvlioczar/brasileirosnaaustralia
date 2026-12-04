@@ -5,6 +5,7 @@
    cidade vazia = a confirmar. Use exatamente o nome da lista CITIES abaixo. */
 const TYPES={d:"Dicas de intercâmbio",t:"Trabalho",h:"Humor",v:"Fotos e vlogs",p:"Perfil pessoal"};
 const CREATORS_RAW=`Julio Cesar Prava|gdayjulio|dhv|Brisbane
+Bruna Alves|brxnalvs|p|Gold Coast
 Stephanie Hiendlmayer Pollier|steph_pollier|p|
 Thais Savacini|thaissavacini|p|Gold Coast
 Chiara Goulart|chiaragoulart|p|
@@ -91,7 +92,7 @@ Marcelly Linhares|mar.marcelly|p|Sydney
 Samuel Abner|samuabner|p|Brisbane
 Débora Afonso|debwora|p|Brisbane
 Patricia Oguido|patriciaoguido|p|
-Karla Westphal|karlawestphal|p|Gold Coast
+Karla Westphal|karlawestphal|t|Gold Coast
 Lorranna Diniz|lorrannadiniz|p|Brisbane
 Tatine Sodré|tatine.sodre|p|Gold Coast
 Ellen Oliveira|ellen_oliveiraoficial|p|Gold Coast

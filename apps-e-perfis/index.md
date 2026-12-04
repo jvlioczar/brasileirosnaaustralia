@@ -4,7 +4,7 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/apps-e-perfis/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/apps-and-accounts/index.md
-Atualizado em 4 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 5 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Apps e perfis
 

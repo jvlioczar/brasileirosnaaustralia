@@ -1,10 +1,10 @@
 # Creators · Brazilians in Australia
 
-> A directory of 566 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 567 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
-Updated 4 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 5 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
@@ -224,7 +224,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Wallace Barbosa](https://www.instagram.com/itswallacenatan/) @itswallacenatan: Personal
 - [Wesley Rosa](https://www.instagram.com/wesleypsrosa/) @wesleypsrosa: Personal
 
-### Gold Coast (79)
+### Gold Coast (80)
 
 - [Alan Felipe](https://www.instagram.com/alanfelipepersonal/) @alanfelipepersonal: Personal
 - [Amanda Melito](https://www.instagram.com/amandamelito/) @amandamelito: Personal
@@ -238,6 +238,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Beatriz Bastos](https://www.instagram.com/_biabastos/) @_biabastos: Study abroad tips, Humour, Photos and vlogs
 - [Bia Thomazi](https://www.instagram.com/biathomazii/) @biathomazii: Personal
 - [Brisa](https://www.instagram.com/brisadjj/) @brisadjj: Personal
+- [Bruna Alves](https://www.instagram.com/brxnalvs/) @brxnalvs: Personal
 - [Bruna Costa](https://www.instagram.com/bucacosta/) @bucacosta: Study abroad tips, Humour
 - [Caio Oltado](https://www.instagram.com/caiooltado/) @caiooltado: Personal
 - [Camila Sayeg](https://www.instagram.com/camila.sayegespindola/) @camila.sayegespindola: Personal
@@ -264,7 +265,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [João Carmo](https://www.instagram.com/jao_jaopedro/) @jao_jaopedro: Personal
 - [Júlia e Vinícius](https://www.instagram.com/ninizampieri/) @ninizampieri: Personal
 - [Juliana Gomes](https://www.instagram.com/julianagomesrealestate/) @julianagomesrealestate: Work
-- [Karla Westphal](https://www.instagram.com/karlawestphal/) @karlawestphal: Personal
+- [Karla Westphal](https://www.instagram.com/karlawestphal/) @karlawestphal: Work
 - [Katt](https://www.instagram.com/cestkatt/) @cestkatt: Personal
 - [Klara Schaffer Carbone](https://www.instagram.com/klaraschafferc/) @klaraschafferc: Personal
 - [Klara Schaffer Carbone e Caio Oltado](https://www.instagram.com/viagempelalente/) @viagempelalente: Photos and vlogs
