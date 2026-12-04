@@ -1,6 +1,6 @@
 # Creators · Brazilians in Australia
 
-> A directory of 564 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 566 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
@@ -224,7 +224,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Wallace Barbosa](https://www.instagram.com/itswallacenatan/) @itswallacenatan: Personal
 - [Wesley Rosa](https://www.instagram.com/wesleypsrosa/) @wesleypsrosa: Personal
 
-### Gold Coast (78)
+### Gold Coast (79)
 
 - [Alan Felipe](https://www.instagram.com/alanfelipepersonal/) @alanfelipepersonal: Personal
 - [Amanda Melito](https://www.instagram.com/amandamelito/) @amandamelito: Personal
@@ -298,6 +298,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Sumaya Sbruzzi Boschetti](https://www.instagram.com/susbruzzi/) @susbruzzi: Photos and vlogs
 - [Taís Lobianco Mansur](https://www.instagram.com/taismansur/) @taismansur: Personal
 - [Tatine Sodré](https://www.instagram.com/tatine.sodre/) @tatine.sodre: Personal
+- [Thais Savacini](https://www.instagram.com/thaissavacini/) @thaissavacini: Personal
 - [Thalita Tatis](https://www.instagram.com/thalitatis/) @thalitatis: Photos and vlogs
 - [Thomas Edson](https://www.instagram.com/thomasedson_/) @thomasedson_: Study abroad tips
 - [Tiago Brant](https://www.instagram.com/tiagobrant/) @tiagobrant: Personal
@@ -437,7 +438,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Study abroad tips
 
-### City to be confirmed (193)
+### City to be confirmed (194)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Personal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Personal
@@ -611,6 +612,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Sofia Cosme](https://www.instagram.com/sofiacosmesilveira/) @sofiacosmesilveira: Personal
 - [Sofia Costa Reis](https://www.instagram.com/sofiareis.d/) @sofiareis.d: Personal
 - [Sophia de Mattos](https://www.instagram.com/sophismattos/) @sophismattos: Personal
+- [Stephanie Hiendlmayer Pollier](https://www.instagram.com/steph_pollier/) @steph_pollier: Personal
 - [Stephany](https://www.instagram.com/nomadesincera/) @nomadesincera: Study abroad tips
 - [Tamara Oliveira](https://www.instagram.com/tamaraooliveir/) @tamaraooliveir: Personal
 - [Tami Souza](https://www.instagram.com/soutamisouza/) @soutamisouza: Personal
