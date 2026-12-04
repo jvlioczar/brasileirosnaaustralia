@@ -513,7 +513,7 @@ def head(k, lang, extra=''):
 <script type="application/ld+json">{jsonld(k, lang)}</script>
 {FONTS}
 <link rel="stylesheet" href="/assets/site.css?v={CSSV}">
-<script src="https://biblioverse.org/superbar.js" defer></script>
+<script src="https://biblioverse.org/superbar_specials.js" defer></script>
 <script src="/assets/site.js?v={JSV}" defer></script>
 </head>'''
 
