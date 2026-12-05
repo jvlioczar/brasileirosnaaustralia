@@ -1,10 +1,10 @@
 # Creators · Brazilians in Australia
 
-> A directory of 569 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 570 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
-Updated 5 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 6 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
@@ -133,7 +133,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Wesley Senna](https://www.instagram.com/wesleysenna/) @wesleysenna: Personal
 - [Zevê](https://www.instagram.com/zv.zeve/) @zv.zeve: Personal
 
-### Brisbane (89)
+### Brisbane (90)
 
 - [Ana Laura](https://www.instagram.com/nutri.analauramandaji/) @nutri.analauramandaji: Personal
 - [André Borges](https://www.instagram.com/pianaaustralia/) @pianaaustralia: Humour
@@ -154,6 +154,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Clara Camille](https://www.instagram.com/nutriclaracamille_/) @nutriclaracamille_: Work
 - [Dani Schneider](https://www.instagram.com/australionautas/) @australionautas: Study abroad tips, Photos and vlogs
 - [Daniela](https://www.instagram.com/dani.dpeng/) @dani.dpeng: Personal
+- [Dayane Silveira](https://www.instagram.com/dayanesilveir.a/) @dayanesilveir.a: Personal
 - [Débora Afonso](https://www.instagram.com/debwora/) @debwora: Personal
 - [Débora Benedito](https://www.instagram.com/debora_benedito/) @debora_benedito: Personal
 - [Elisa Monteiro](https://www.instagram.com/elisamadeit/) @elisamadeit: Personal

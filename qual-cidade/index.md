@@ -4,7 +4,7 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/which-city/index.md
-Atualizado em 5 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 6 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Qual cidade?
 
