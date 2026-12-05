@@ -1,6 +1,6 @@
 # Criadores · Brasileiros na Austrália
 
-> Diretório com 568 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
+> Diretório com 569 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/index.md
@@ -133,7 +133,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Wesley Senna](https://www.instagram.com/wesleysenna/) @wesleysenna: Perfil pessoal
 - [Zevê](https://www.instagram.com/zv.zeve/) @zv.zeve: Perfil pessoal
 
-### Brisbane (88)
+### Brisbane (89)
 
 - [Ana Laura](https://www.instagram.com/nutri.analauramandaji/) @nutri.analauramandaji: Perfil pessoal
 - [André Borges](https://www.instagram.com/pianaaustralia/) @pianaaustralia: Humor
@@ -215,6 +215,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Tayse Carvalho](https://www.instagram.com/cstayse/) @cstayse: Perfil pessoal
 - [Thais Coelho](https://www.instagram.com/dra.thaiscoelho_/) @dra.thaiscoelho_: Fotos e vlogs
 - [Thaíse Sanson](https://www.instagram.com/thaisesanson/) @thaisesanson: Perfil pessoal
+- [Thayane Jones](https://www.instagram.com/thayyjones/) @thayyjones: Perfil pessoal
 - [Thays Silva](https://www.instagram.com/thayssilva10/) @thayssilva10: Perfil pessoal
 - [Thiago Deoti](https://www.instagram.com/deoteras/) @deoteras: Dicas de intercâmbio
 - [Thiago Morandini](https://www.instagram.com/thi.morandini/) @thi.morandini: Trabalho

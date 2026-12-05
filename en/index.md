@@ -1,6 +1,6 @@
 # Creators · Brazilians in Australia
 
-> A directory of 568 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 569 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
@@ -133,7 +133,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Wesley Senna](https://www.instagram.com/wesleysenna/) @wesleysenna: Personal
 - [Zevê](https://www.instagram.com/zv.zeve/) @zv.zeve: Personal
 
-### Brisbane (88)
+### Brisbane (89)
 
 - [Ana Laura](https://www.instagram.com/nutri.analauramandaji/) @nutri.analauramandaji: Personal
 - [André Borges](https://www.instagram.com/pianaaustralia/) @pianaaustralia: Humour
@@ -215,6 +215,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Tayse Carvalho](https://www.instagram.com/cstayse/) @cstayse: Personal
 - [Thais Coelho](https://www.instagram.com/dra.thaiscoelho_/) @dra.thaiscoelho_: Photos and vlogs
 - [Thaíse Sanson](https://www.instagram.com/thaisesanson/) @thaisesanson: Personal
+- [Thayane Jones](https://www.instagram.com/thayyjones/) @thayyjones: Personal
 - [Thays Silva](https://www.instagram.com/thayssilva10/) @thayssilva10: Personal
 - [Thiago Deoti](https://www.instagram.com/deoteras/) @deoteras: Study abroad tips
 - [Thiago Morandini](https://www.instagram.com/thi.morandini/) @thi.morandini: Work
