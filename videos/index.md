@@ -4,7 +4,7 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/videos/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/videos/index.md
-Atualizado em 6 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 7 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Vídeos
 

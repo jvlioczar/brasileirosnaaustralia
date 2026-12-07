@@ -9,7 +9,7 @@
   --land:#e3f1ee; --land-edge:#003c3c; --star:transparent;
   --board:#003c3c; --board-fg:#fab400; --board-dim:#8fbdb6; --board-line:#0b5252;
   --t-d:#008c78; --t-t:#003c3c; --t-h:#a87800; --t-v:#b5521b; --t-p:#5f7a77;
-  --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --display:"Stack Sans Headline","Arial Black",system-ui,sans-serif;
   --body:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --shadow:4px 4px 0 var(--line);
@@ -75,8 +75,9 @@ p,li,h4,summary,.label,.stamp-rule,.lede,.rline,.board-foot{text-wrap:balance}
 @keyframes hintbob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
 @keyframes burgerpulse{0%,100%{box-shadow:0 0 0 0 rgba(250,180,0,.9)}50%{box-shadow:0 0 0 7px rgba(250,180,0,0)}}
 @media (prefers-reduced-motion:reduce){.hint,.burger.pulse{animation:none!important}}
-.brand{font:800 18px var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;background:none;border:0;cursor:pointer;padding:0}
+.brand{font:280 18px var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;background:none;border:0;cursor:pointer;padding:0}
 .brand{display:inline-flex;align-items:baseline;gap:1px;font-size:22px;letter-spacing:-.04em}
+.brand b{font-weight:inherit}
 .brand .br{color:var(--green)}
 .brand i{font:600 13px var(--mono);font-style:normal;color:var(--ink2);letter-spacing:0;margin:0 1px}
 .brand .au{color:var(--yellow)}
@@ -88,7 +89,7 @@ p,li,h4,summary,.label,.stamp-rule,.lede,.rline,.board-foot{text-wrap:balance}
 
 /* ---------- HERO ---------- */
 .hero{text-align:center;padding-block:44px 36px;border-bottom:2px solid var(--line)}
-.title{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px);font-size:clamp(30px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:0 0 14px;flex-wrap:wrap}
+.title{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px);font-size:clamp(30px,5vw,60px);font-weight:280;letter-spacing:-.03em;line-height:1.05;margin:0 0 14px;flex-wrap:wrap}
 .title .na{color:var(--green)}
 .title svg{height:1.25em;width:auto;flex:none;max-width:100%}
 .title svg path{stroke:none}

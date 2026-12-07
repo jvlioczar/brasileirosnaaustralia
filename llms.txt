@@ -2,7 +2,7 @@
 
 > A Austrália para brasileiros: quem cria conteúdo sobre viver na Austrália, as agências de intercâmbio, os apps do dia a dia e o passo a passo de quem está de mudança.
 
-Diretório gratuito e bilíngue para brasileiros que vivem ou querem viver na Austrália, parte da BiblioVerse. Cada seção é uma página própria: o português (pt-BR) fica na raiz e o inglês (en-AU) em /en/. Todas as páginas trazem o conteúdo completo no HTML e também têm uma versão em Markdown (index.md). Atualizado em 2026-12-06.
+Diretório gratuito e bilíngue para brasileiros que vivem ou querem viver na Austrália, parte da BiblioVerse. Cada seção é uma página própria: o português (pt-BR) fica na raiz e o inglês (en-AU) em /en/. Todas as páginas trazem o conteúdo completo no HTML e também têm uma versão em Markdown (index.md). Atualizado em 2026-12-07.
 
 ## Conteúdo completo
 
