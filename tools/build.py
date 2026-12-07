@@ -436,7 +436,7 @@ a.tab{text-decoration:none;display:inline-block}
 .lang a{font:700 12px var(--mono);letter-spacing:.06em;padding:5px 9px;background:var(--card);color:var(--ink);text-decoration:none}
 .lang a+a{border-left:2px solid var(--ink)}
 .lang a[aria-current="true"]{background:var(--ink);color:var(--paper)}
-.sh h1{flex:none;font-size:clamp(28px,3.6vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.sh h1{flex:none;font-size:clamp(28px,3.6vw,44px);font-weight:280;letter-spacing:-.02em;line-height:1}
 .crumbs{margin:0 0 18px;text-align:center;font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
 .crumbs ol{list-style:none;margin:0;padding:0;display:inline-flex;flex-wrap:wrap;gap:4px 8px;justify-content:center}
 .crumbs li+li::before{content:"›";margin-right:8px;opacity:.6}
