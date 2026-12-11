@@ -1,10 +1,10 @@
 # Criadores · Brasileiros na Austrália
 
-> Diretório com 570 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
+> Diretório com 571 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/index.md
-Atualizado em 7 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 11 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Criadores
 
@@ -441,7 +441,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Dicas de intercâmbio
 
-### Cidade indefinida (195)
+### Cidade indefinida (196)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Perfil pessoal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Perfil pessoal
@@ -597,6 +597,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Papo Reto Austrália](https://www.instagram.com/paporetoaustralia/) @paporetoaustralia: Dicas de intercâmbio
 - [Patricia Martins](https://www.instagram.com/patriciapsychologist/) @patriciapsychologist: Trabalho
 - [Patricia Oguido](https://www.instagram.com/patriciaoguido/) @patriciaoguido: Perfil pessoal
+- [Paula Buch](https://www.instagram.com/paulabuch/) @paulabuch: Perfil pessoal
 - [Paulo Rangel](https://www.instagram.com/_rangelnobre/) @_rangelnobre: Perfil pessoal
 - [Pipo Santos](https://www.instagram.com/pipo_sant0s/) @pipo_sant0s: Trabalho, Fotos e vlogs
 - [Priscila Dalben](https://www.instagram.com/priidalben/) @priidalben: Perfil pessoal

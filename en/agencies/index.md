@@ -4,7 +4,7 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/agencies/
 Other language: https://brasileirosnaaustralia.biblioverse.org/agencias/index.md
-Updated 7 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 11 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Agencies
 

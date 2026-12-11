@@ -1,10 +1,10 @@
 # Creators · Brazilians in Australia
 
-> A directory of 570 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 571 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
-Updated 7 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 11 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
@@ -441,7 +441,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Study abroad tips
 
-### City to be confirmed (195)
+### City to be confirmed (196)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Personal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Personal
@@ -597,6 +597,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Papo Reto Austrália](https://www.instagram.com/paporetoaustralia/) @paporetoaustralia: Study abroad tips
 - [Patricia Martins](https://www.instagram.com/patriciapsychologist/) @patriciapsychologist: Work
 - [Patricia Oguido](https://www.instagram.com/patriciaoguido/) @patriciaoguido: Personal
+- [Paula Buch](https://www.instagram.com/paulabuch/) @paulabuch: Personal
 - [Paulo Rangel](https://www.instagram.com/_rangelnobre/) @_rangelnobre: Personal
 - [Pipo Santos](https://www.instagram.com/pipo_sant0s/) @pipo_sant0s: Work, Photos and vlogs
 - [Priscila Dalben](https://www.instagram.com/priidalben/) @priidalben: Personal
