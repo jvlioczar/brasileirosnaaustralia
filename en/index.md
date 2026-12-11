@@ -1,6 +1,6 @@
 # Creators · Brazilians in Australia
 
-> A directory of 571 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 572 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
@@ -133,7 +133,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Wesley Senna](https://www.instagram.com/wesleysenna/) @wesleysenna: Personal
 - [Zevê](https://www.instagram.com/zv.zeve/) @zv.zeve: Personal
 
-### Brisbane (90)
+### Brisbane (91)
 
 - [Ana Laura](https://www.instagram.com/nutri.analauramandaji/) @nutri.analauramandaji: Personal
 - [André Borges](https://www.instagram.com/pianaaustralia/) @pianaaustralia: Humour
@@ -159,6 +159,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Débora Benedito](https://www.instagram.com/debora_benedito/) @debora_benedito: Personal
 - [Elisa Monteiro](https://www.instagram.com/elisamadeit/) @elisamadeit: Personal
 - [Erick Gent](https://www.instagram.com/erickgent/) @erickgent: Study abroad tips
+- [Estevão Gabriel](https://www.instagram.com/estevao_ogabriel/) @estevao_ogabriel: Personal
 - [Fernanda Franca Pércia](https://www.instagram.com/fernandapercia/) @fernandapercia: Personal
 - [Fernanda Matias](https://www.instagram.com/fehmattias/) @fehmattias: Personal
 - [Giovanna Travain](https://www.instagram.com/giotravain/) @giotravain: Personal
