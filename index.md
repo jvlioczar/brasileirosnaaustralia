@@ -1,10 +1,10 @@
 # Criadores · Brasileiros na Austrália
 
-> Diretório com 572 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
+> Diretório com 574 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/index.md
-Atualizado em 11 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 19 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Criadores
 
@@ -227,7 +227,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Wallace Barbosa](https://www.instagram.com/itswallacenatan/) @itswallacenatan: Perfil pessoal
 - [Wesley Rosa](https://www.instagram.com/wesleypsrosa/) @wesleypsrosa: Perfil pessoal
 
-### Gold Coast (80)
+### Gold Coast (81)
 
 - [Alan Felipe](https://www.instagram.com/alanfelipepersonal/) @alanfelipepersonal: Perfil pessoal
 - [Amanda Melito](https://www.instagram.com/amandamelito/) @amandamelito: Perfil pessoal
@@ -278,6 +278,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Louise Massoni](https://www.instagram.com/louisemassoni/) @louisemassoni: Perfil pessoal
 - [Lucas Di Mothe](https://www.instagram.com/lucasdimothe/) @lucasdimothe: Perfil pessoal
 - [Luísa Pires](https://www.instagram.com/luisapire.s/) @luisapire.s: Fotos e vlogs
+- [Luiza Florenque](https://www.instagram.com/lflorenque/) @lflorenque: Perfil pessoal
 - [Maialu Vidigal da Fonseca](https://www.instagram.com/maiavid/) @maiavid: Dicas de intercâmbio, Fotos e vlogs
 - [Malu Ribeiro](https://www.instagram.com/malu__ribeiro/) @malu__ribeiro: Perfil pessoal
 - [Marcella Graça](https://www.instagram.com/marcellago_/) @marcellago_: Perfil pessoal
@@ -442,7 +443,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Dicas de intercâmbio
 
-### Cidade indefinida (196)
+### Cidade indefinida (197)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Perfil pessoal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Perfil pessoal
@@ -588,6 +589,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Mineiro na Austrália](https://www.instagram.com/mineironaustralia/) @mineironaustralia: Dicas de intercâmbio, Trabalho
 - [Myere Maia](https://www.instagram.com/myeremaia/) @myeremaia: Perfil pessoal
 - [Nanda Fabiane](https://www.instagram.com/a.jornanda/) @a.jornanda: Perfil pessoal
+- [Natalia Lubarino](https://www.instagram.com/nat.lubarino/) @nat.lubarino: Perfil pessoal
 - [Natana Zolini](https://www.instagram.com/natanazolini.art/) @natanazolini.art: Perfil pessoal
 - [Nathalia Bryk](https://www.instagram.com/natbryk/) @natbryk: Perfil pessoal
 - [Nathália Marques](https://www.instagram.com/marquesnathii2/) @marquesnathii2: Perfil pessoal

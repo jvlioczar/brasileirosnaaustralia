@@ -5,6 +5,8 @@
    cidade vazia = a confirmar. Use exatamente o nome da lista CITIES abaixo. */
 const TYPES={d:"Dicas de intercâmbio",t:"Trabalho",h:"Humor",v:"Fotos e vlogs",p:"Perfil pessoal"};
 const CREATORS_RAW=`Julio Cesar Prava|gdayjulio|dhv|Brisbane
+Natalia Lubarino|nat.lubarino|p|
+Luiza Florenque|lflorenque|p|Gold Coast
 Estevão Gabriel|estevao_ogabriel|p|Brisbane
 Paula Buch|paulabuch|p|
 Dayane Silveira|dayanesilveir.a|p|Brisbane

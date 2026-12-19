@@ -1,10 +1,10 @@
 # Creators · Brazilians in Australia
 
-> A directory of 572 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 574 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
-Updated 11 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 19 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
@@ -227,7 +227,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Wallace Barbosa](https://www.instagram.com/itswallacenatan/) @itswallacenatan: Personal
 - [Wesley Rosa](https://www.instagram.com/wesleypsrosa/) @wesleypsrosa: Personal
 
-### Gold Coast (80)
+### Gold Coast (81)
 
 - [Alan Felipe](https://www.instagram.com/alanfelipepersonal/) @alanfelipepersonal: Personal
 - [Amanda Melito](https://www.instagram.com/amandamelito/) @amandamelito: Personal
@@ -278,6 +278,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Louise Massoni](https://www.instagram.com/louisemassoni/) @louisemassoni: Personal
 - [Lucas Di Mothe](https://www.instagram.com/lucasdimothe/) @lucasdimothe: Personal
 - [Luísa Pires](https://www.instagram.com/luisapire.s/) @luisapire.s: Photos and vlogs
+- [Luiza Florenque](https://www.instagram.com/lflorenque/) @lflorenque: Personal
 - [Maialu Vidigal da Fonseca](https://www.instagram.com/maiavid/) @maiavid: Study abroad tips, Photos and vlogs
 - [Malu Ribeiro](https://www.instagram.com/malu__ribeiro/) @malu__ribeiro: Personal
 - [Marcella Graça](https://www.instagram.com/marcellago_/) @marcellago_: Personal
@@ -442,7 +443,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Study abroad tips
 
-### City to be confirmed (196)
+### City to be confirmed (197)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Personal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Personal
@@ -588,6 +589,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Mineiro na Austrália](https://www.instagram.com/mineironaustralia/) @mineironaustralia: Study abroad tips, Work
 - [Myere Maia](https://www.instagram.com/myeremaia/) @myeremaia: Personal
 - [Nanda Fabiane](https://www.instagram.com/a.jornanda/) @a.jornanda: Personal
+- [Natalia Lubarino](https://www.instagram.com/nat.lubarino/) @nat.lubarino: Personal
 - [Natana Zolini](https://www.instagram.com/natanazolini.art/) @natanazolini.art: Personal
 - [Nathalia Bryk](https://www.instagram.com/natbryk/) @natbryk: Personal
 - [Nathália Marques](https://www.instagram.com/marquesnathii2/) @marquesnathii2: Personal
