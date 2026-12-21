@@ -1,10 +1,10 @@
 # Criadores · Brasileiros na Austrália
 
-> Diretório com 574 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
+> Diretório com 575 brasileiros que criam conteúdo sobre a vida na Austrália, por cidade e tipo de conteúdo, mais agências, apps, comparador de cidades e guia de chegada.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/index.md
-Atualizado em 19 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 21 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Criadores
 
@@ -12,7 +12,7 @@ Brasileiros que criam conteúdo sobre a vida na Austrália e, no filtro Australi
 
 Link: https://brasileirosnaaustralia.biblioverse.org/
 
-### Sydney (118)
+### Sydney (119)
 
 - [Adonay Pachoute](https://www.instagram.com/adonay_pachoute/) @adonay_pachoute: Perfil pessoal
 - [Alan Noce](https://www.instagram.com/noce.br/) @noce.br: Perfil pessoal
@@ -54,6 +54,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Fabiana De Donato](https://www.instagram.com/fabianadedonato/) @fabianadedonato: Dicas de intercâmbio
 - [Fê Siqueira](https://www.instagram.com/fefesiqueiraa/) @fefesiqueiraa: Dicas de intercâmbio, Trabalho
 - [Fernanda de Barros](https://www.instagram.com/ferbarros.aqui/) @ferbarros.aqui: Trabalho
+- [Fernanda Santarosa](https://www.instagram.com/myaushome/) @myaushome: Fotos e vlogs
 - [Francielli Angelotti](https://www.instagram.com/francielliangelotti/) @francielliangelotti: Perfil pessoal
 - [Gabriela Cacau](https://www.instagram.com/gabcacauphotography/) @gabcacauphotography: Trabalho
 - [Gabriela Lentisco](https://www.instagram.com/gabilentisco/) @gabilentisco: Perfil pessoal

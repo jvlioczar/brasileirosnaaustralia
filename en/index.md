@@ -1,10 +1,10 @@
 # Creators · Brazilians in Australia
 
-> A directory of 574 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 575 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
-Updated 19 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 21 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
@@ -12,7 +12,7 @@ Brazilians creating content about life in Australia and, under the Australians f
 
 Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
-### Sydney (118)
+### Sydney (119)
 
 - [Adonay Pachoute](https://www.instagram.com/adonay_pachoute/) @adonay_pachoute: Personal
 - [Alan Noce](https://www.instagram.com/noce.br/) @noce.br: Personal
@@ -54,6 +54,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Fabiana De Donato](https://www.instagram.com/fabianadedonato/) @fabianadedonato: Study abroad tips
 - [Fê Siqueira](https://www.instagram.com/fefesiqueiraa/) @fefesiqueiraa: Study abroad tips, Work
 - [Fernanda de Barros](https://www.instagram.com/ferbarros.aqui/) @ferbarros.aqui: Work
+- [Fernanda Santarosa](https://www.instagram.com/myaushome/) @myaushome: Photos and vlogs
 - [Francielli Angelotti](https://www.instagram.com/francielliangelotti/) @francielliangelotti: Personal
 - [Gabriela Cacau](https://www.instagram.com/gabcacauphotography/) @gabcacauphotography: Work
 - [Gabriela Lentisco](https://www.instagram.com/gabilentisco/) @gabilentisco: Personal
