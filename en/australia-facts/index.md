@@ -4,7 +4,7 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/australia-facts/
 Other language: https://brasileirosnaaustralia.biblioverse.org/conheca-a-australia/index.md
-Updated 21 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 24 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Facts about Australia
 
@@ -14,7 +14,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/australia-facts/
 
 ### Key numbers
 
-- **27.9m** people (Mar 2026)
+- **28m** people (Jun 2026)
 - **7.69m km²** 6th largest country
 - **6 + 2** states and territories
 - **Canberra** national capital
@@ -41,7 +41,7 @@ Six states: New South Wales (Sydney), Victoria (Melbourne), Queensland (Brisbane
 
 ### Population
 
-About 27.9 million people (ABS, March 2026), more than five times New Zealand. Only Sydney, Melbourne, Brisbane, Perth and Adelaide have over a million people, and all of them are on the coast.
+About 28 million people (ABS, June 2026), more than five times New Zealand. Only Sydney, Melbourne, Brisbane, Perth and Adelaide have over a million people, and all of them are on the coast.
 
 ### Diversity
 
@@ -133,7 +133,7 @@ Australia co-hosted the record-breaking 2023 FIFA Women's World Cup with New Zea
 
 - [DFAT: About Australia](https://www.dfat.gov.au/about-australia)
 - [DFAT: Australia in Brief](https://www.dfat.gov.au/about-us/publications)
-- [ABS: Population, March 2026](https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release)
+- [ABS: Population, June 2026](https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release)
 - [ABS: Data by Region](https://dbr.abs.gov.au/region.html?lyr=aus&rgn=AUS)
 - [AIHW: Profile of Australia's population](https://www.aihw.gov.au/reports/australias-health/profile-of-australias-population)
 - [Tourism Australia: Key facts](https://www.australia.com/en/facts-and-planning/about-australia/key-facts-about-australia.html)

@@ -4,11 +4,11 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/
 Other language: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/index.md
-Updated 21 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 24 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Arrival guide
 
-In the order things happen, from Brazil to your first car. Figures checked in October 2026. Rules change, so always double-check on the official website.
+In the order things happen, from Brazil to your first car. Figures checked in December 2026. Rules change, so always double-check on the official website.
 
 Link: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/
 
@@ -18,7 +18,7 @@ _Visa, health cover and leaving Brazil's tax system_
 
 #### Student visa (subclass 500)
 
-Base application charge from 1 July 2026: A$2,050 for English courses (ELICOS) and A$2,500 for higher education, postgrad and VET courses. While your course is in session you can work up to 48 hours per fortnight; during official course breaks there's no limit.
+Base application charge from 1 July 2026: A$2,050 for English courses (ELICOS) and A$2,500 for higher education, postgrad and VET courses. While your course is in session you can work up to 48 hours per fortnight; during official course breaks there's no limit. Since 28 November 2026, applying from inside Australia costs an extra A$1,500 per person, with few exceptions.
 
 #### Work and Holiday (subclass 462)
 
@@ -26,11 +26,11 @@ For Brazilians aged 18 to 30, with up to 500 places a year. You'll need a comple
 
 #### Proof of funds: is it compulsory?
 
-Having the money is compulsory; attaching proof depends on your case. For a student visa, the official benchmark is A$29,710 a year for living costs (pro rata for shorter courses), plus your first year of course fees and travel. Add A$10,394 for a partner and A$4,449 for each child. With a level 1 or 2 provider, Brazilians usually don't need to attach bank statements when applying, but Home Affairs can ask for them at any time; level 3 providers require them. For the Work and Holiday visa, proof is required: around A$5,000, plus enough for a return flight.
+Having the money is compulsory; attaching proof depends on your case. For a student visa, the official benchmark is A$29,710 a year for living costs (pro rata for shorter courses), plus your first year of course fees and travel. If your family can be included, add A$10,394 for a partner and A$4,449 for each child. Since 2 October 2026, most student visa applications can't include a partner or children. There are exceptions, such as PhDs, full foreign government scholarships and families already included in a student visa. You also can't add family members after the visa is granted. With a level 1 or 2 provider, Brazilians usually don't need to attach bank statements when applying, but Home Affairs can ask for them at any time; level 3 providers require them. For the Work and Holiday visa, proof is required: around A$5,000, plus enough for a return flight.
 
 #### Brazil's current evidence level
 
-Under the Simplified Student Visa Framework, Brazil has been at evidence level 2 since April 2025, when it dropped from level 1 after a rise in refusals. The scale runs from 1 (fewer documents) to 3 (more documents) and is reviewed regularly. Before you apply, check what applies to you with the Home Affairs Document Checklist Tool, entering your passport and your provider.
+Under the Simplified Student Visa Framework, Brazil's last known level is evidence level 2, reported in April 2025, when it dropped from level 1 after a rise in refusals. The scale runs from 1 (fewer documents) to 3 (more documents). The government reviews the levels, most recently on 30 September 2026, and doesn't publish the country list. Before you apply, check what applies to you with the Home Affairs Document Checklist Tool, entering your passport and your provider.
 
 #### Health cover is compulsory
 
@@ -193,6 +193,8 @@ For applications made from 2 October 2026, current student visa holders applying
 
 People on a **WHV (417 or 462)**, a visitor visa (600) or a Temporary Graduate visa (485) can't switch to a student visa onshore any more either. Applications lodged before 2 October stay under the old rules.
 
+**Family:** since 2 October 2026, most student visa applications can't include a partner or children. There are exceptions, such as PhDs, full foreign government scholarships and families already included in a student visa. You also can't add family members after the visa is granted.
+
 #### What a new student visa needs
 
 - A **CoE** (Confirmation of Enrolment) for a CRICOS-registered course;
@@ -204,13 +206,14 @@ People on a **WHV (417 or 462)**, a visitor visa (600) or a Temporary Graduate v
 
 - **2nd year**: 3 months (88 days) of specified work on your first visa.
 - **3rd year**: 6 months of specified work on your second visa.
+- **Change announced for 1 March 2027**: the 2nd year will require 4 months of work, and 2nd and 3rd visas will need a paid registration and a ballot. The transition rules are detailed: check Home Affairs before you plan.
 - It has to be in the regional areas the government lists: farming, fishing, mining and construction, plus tourism and hospitality in northern and remote Australia. Check the postcode on the official list before you take the job.
 - The work must be paid at award rates, with payslips and an employer reference. Cash-in-hand work doesn't count.
 - You still need to be aged 18 to 30 on the day you apply for your second or third visa.
 
 #### After you graduate
 
-If you've finished a CRICOS course of at least 2 years, look at the **Temporary Graduate visa (485)**, applied for onshore within 6 months of finishing. Right now the age limit is 35 in most cases and the minimum English is IELTS 6.5 or equivalent.
+If you've finished a CRICOS course of at least 2 years, look at the **Temporary Graduate visa (485)**, applied for onshore within 6 months of finishing. Right now the age limit is 35 in most cases and the minimum English is IELTS 6.5 or equivalent. The base charge is A$5,750 since 1 July 2026, plus A$1,500 per person if you apply from inside Australia since 28 November.
 
 Sources: Home Affairs (immi.homeaffairs.gov.au), Migration Amendment (Student Visa Reform) Regulations 2026 and LIN 26/102. Visa rules change often: if in doubt, talk to a registered migration agent (MARA).
 
@@ -229,13 +232,13 @@ _Keep them in your phone_
 
 ## Frequently asked questions
 
-Short answers based on the guide above. Figures checked in October 2026; rules change, so confirm on the official website.
+Short answers based on the guide above. Figures checked in December 2026; rules change, so confirm on the official website.
 
 Link: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/#faq
 
 ### How much does an Australian student visa cost?
 
-Since 1 July 2026 the base fee is A$2,050 for English courses (ELICOS) and A$2,500 for degrees, postgraduate and vocational courses. On top of the fee you need OSHC (health cover) and proof of living costs.
+Since 1 July 2026 the base fee is A$2,050 for English courses (ELICOS) and A$2,500 for degrees, postgraduate and vocational courses. Since 28 November 2026, applying from inside Australia costs an extra A$1,500 per person, with few exceptions. On top of the fee you need OSHC (health cover) and proof of living costs.
 
 ### How many hours can a student work in Australia?
 
@@ -251,7 +254,7 @@ Yes. The Work and Holiday visa (subclass 462) is for Brazilians aged 18 to 30, w
 
 ### How much money do I need to show for a student visa?
 
-The official benchmark is A$29,710 a year for living costs, plus the first year of the course and the airfare. A partner adds A$10,394 and each child A$4,449. Having the money is mandatory; attaching bank statements depends on the school's evidence level, and Brazil has been at level 2 since April 2025.
+The official benchmark is A$29,710 a year for living costs, plus the first year of the course and the airfare. When family can be included, a partner adds A$10,394 and each child A$4,449; since 2 October 2026 most students can't include them. Having the money is mandatory; attaching bank statements depends on the evidence levels of your school and country. Brazil's last known level is 2, reported in April 2025.
 
 ### Do I need health insurance in Australia?
 

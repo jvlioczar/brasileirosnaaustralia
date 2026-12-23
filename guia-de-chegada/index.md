@@ -4,11 +4,11 @@
 
 URL: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/
 Outra língua: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/index.md
-Atualizado em 21 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
+Atualizado em 24 de dezembro de 2026 Informação geral. Não substitui agente de migração registrado (MARA), contador ou advogado.
 
 ## Guia de chegada
 
-Na ordem em que as coisas acontecem, do Brasil até o primeiro carro. Valores conferidos em outubro de 2026. Regras mudam: confirme sempre no site oficial.
+Na ordem em que as coisas acontecem, do Brasil até o primeiro carro. Valores conferidos em dezembro de 2026. Regras mudam: confirme sempre no site oficial.
 
 Link: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/
 
@@ -18,7 +18,7 @@ _Visto, seguro saúde e a saída fiscal do Brasil_
 
 #### Visto de estudante (subclass 500)
 
-Taxa base desde 1º de julho de 2026: A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Durante as aulas o limite é 48 h por quinzena de trabalho; nas férias oficiais do curso não há limite.
+Taxa base desde 1º de julho de 2026: A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Durante as aulas o limite é 48 h por quinzena de trabalho; nas férias oficiais do curso não há limite. Desde 28 de novembro de 2026, quem pede de dentro da Austrália paga mais A$ 1.500 por pessoa, com poucas exceções.
 
 #### Work and Holiday (subclass 462)
 
@@ -26,11 +26,11 @@ Para brasileiros de 18 a 30 anos, com até 500 vagas por ano. Exige ensino super
 
 #### Reserva financeira: é obrigatória?
 
-Ter o dinheiro é obrigatório; anexar o comprovante depende do caso. No visto de estudante, a referência oficial é A$ 29.710 por ano de custo de vida (proporcional em cursos mais curtos), mais o primeiro ano do curso e a passagem. Cônjuge soma A$ 10.394 e cada filho, A$ 4.449. Em escolas de nível 1 ou 2, o brasileiro normalmente não precisa anexar extratos no pedido, mas a imigração pode pedir a qualquer momento; escolas de nível 3 exigem. No Work and Holiday, a comprovação é exigida: cerca de A$ 5.000, mais o dinheiro da passagem de volta.
+Ter o dinheiro é obrigatório; anexar o comprovante depende do caso. No visto de estudante, a referência oficial é A$ 29.710 por ano de custo de vida (proporcional em cursos mais curtos), mais o primeiro ano do curso e a passagem. Quando a família pode entrar no pedido, cônjuge soma A$ 10.394 e cada filho, A$ 4.449. Desde 2 de outubro de 2026, a maioria dos pedidos de visto de estudante não pode incluir cônjuge nem filhos. Há exceções, como doutorado, bolsa integral de governo estrangeiro e famílias que já estavam incluídas num visto de estudante. Também não dá para acrescentar a família depois que o visto sai. Em escolas de nível 1 ou 2, o brasileiro normalmente não precisa anexar extratos no pedido, mas a imigração pode pedir a qualquer momento; escolas de nível 3 exigem. No Work and Holiday, a comprovação é exigida: cerca de A$ 5.000, mais o dinheiro da passagem de volta.
 
 #### Em que nível o Brasil está agora
 
-No sistema de visto de estudante (Simplified Student Visa Framework), o Brasil está no nível 2 de evidência desde abril de 2025, quando caiu do nível 1 por causa do aumento de recusas. A escala vai de 1 (menos documentos) a 3 (mais documentos) e é revisada periodicamente. Antes de aplicar, confira o que vale para você na ferramenta Document Checklist do Home Affairs, informando seu passaporte e sua escola.
+No sistema de visto de estudante (Simplified Student Visa Framework), o último nível conhecido do Brasil é o nível 2 de evidência, noticiado em abril de 2025, quando o país caiu do nível 1 por causa do aumento de recusas. A escala vai de 1 (menos documentos) a 3 (mais documentos). O governo revisa os níveis, a última vez em 30 de setembro de 2026, e não publica a lista de países. Antes de aplicar, confira o que vale para você na ferramenta Document Checklist do Home Affairs, informando seu passaporte e sua escola.
 
 #### Seguro saúde obrigatório
 
@@ -193,6 +193,8 @@ Para pedidos feitos a partir de 2/10/2026, quem já tem visto de estudante e que
 
 Quem está com **WHV (417 ou 462)**, visto de turista (600) ou Temporary Graduate (485) também não pode mais trocar para estudante dentro do país. Pedidos feitos antes de 2/10 seguem as regras antigas.
 
+**Família:** desde 2 de outubro de 2026, a maioria dos pedidos de visto de estudante não pode incluir cônjuge nem filhos. Há exceções, como doutorado, bolsa integral de governo estrangeiro e famílias que já estavam incluídas num visto de estudante. Também não dá para acrescentar a família depois que o visto sai.
+
 #### O que o novo visto de estudante pede
 
 - **CoE** (Confirmation of Enrolment) de um curso registrado no CRICOS;
@@ -204,13 +206,14 @@ Quem está com **WHV (417 ou 462)**, visto de turista (600) ou Temporary Graduat
 
 - **2º ano**: 3 meses (88 dias) de specified work durante o primeiro visto.
 - **3º ano**: 6 meses de specified work durante o segundo visto.
+- **Mudança anunciada para 1º de março de 2027**: o 2º ano passa a exigir 4 meses de trabalho, e o 2º e o 3º visto passam a ter inscrição paga e sorteio. As regras de transição são detalhadas: confira no Home Affairs antes de planejar.
 - Vale trabalho em áreas regionais definidas pelo governo: agricultura, pesca, mineração e construção, além de turismo e hospitalidade no norte e em áreas remotas. Confira o CEP (postcode) na lista oficial antes de aceitar a vaga.
 - Precisa ser trabalho pago dentro do award, com payslips e referência do empregador. Trabalho em dinheiro vivo (cash in hand) não conta.
 - Você ainda precisa ter entre 18 e 30 anos no dia do pedido do 2º ou 3º visto.
 
 #### Depois de formado
 
-Quem concluiu um curso de pelo menos 2 anos (CRICOS) pode olhar o **Temporary Graduate (485)**, pedido dentro da Austrália em até 6 meses depois do fim do curso. Hoje o limite é de 35 anos na maioria dos casos e o inglês mínimo é IELTS 6.5 ou equivalente.
+Quem concluiu um curso de pelo menos 2 anos (CRICOS) pode olhar o **Temporary Graduate (485)**, pedido dentro da Austrália em até 6 meses depois do fim do curso. Hoje o limite é de 35 anos na maioria dos casos e o inglês mínimo é IELTS 6.5 ou equivalente. A taxa base é A$ 5.750 desde 1º de julho de 2026, mais A$ 1.500 por pessoa para quem pede de dentro da Austrália desde 28 de novembro.
 
 Fontes: Home Affairs (immi.homeaffairs.gov.au), Migration Amendment (Student Visa Reform) Regulations 2026 e LIN 26/102. As regras de visto mudam com frequência: em caso de dúvida, fale com um agente de migração registrado (MARA).
 
@@ -229,13 +232,13 @@ _Guarde no celular_
 
 ## Perguntas frequentes
 
-Respostas curtas com base no guia acima. Valores conferidos em outubro de 2026; regras mudam, confirme no site oficial.
+Respostas curtas com base no guia acima. Valores conferidos em dezembro de 2026; regras mudam, confirme no site oficial.
 
 Link: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/#faq
 
 ### Quanto custa o visto de estudante para a Austrália?
 
-Desde 1º de julho de 2026, a taxa base é A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Além da taxa, o visto exige OSHC (seguro saúde) e comprovar o custo de vida.
+Desde 1º de julho de 2026, a taxa base é A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Desde 28 de novembro de 2026, quem pede de dentro da Austrália paga mais A$ 1.500 por pessoa, com poucas exceções. Além da taxa, o visto exige OSHC (seguro saúde) e comprovar o custo de vida.
 
 ### Quantas horas um estudante pode trabalhar na Austrália?
 
@@ -251,7 +254,7 @@ Sim. O visto Work and Holiday (subclass 462) é para brasileiros de 18 a 30 anos
 
 ### Quanto dinheiro preciso comprovar para o visto de estudante?
 
-A referência oficial é A$ 29.710 por ano de custo de vida, mais o primeiro ano do curso e a passagem. Cônjuge soma A$ 10.394 e cada filho, A$ 4.449. Ter o dinheiro é obrigatório; anexar extratos depende do nível de evidência da escola, e o Brasil está no nível 2 desde abril de 2025.
+A referência oficial é A$ 29.710 por ano de custo de vida, mais o primeiro ano do curso e a passagem. Quando a família pode entrar no pedido, cônjuge soma A$ 10.394 e cada filho, A$ 4.449; desde 2 de outubro de 2026, a maioria dos estudantes não pode incluí-la. Ter o dinheiro é obrigatório; anexar extratos depende do nível de evidência da escola e do país. O último nível conhecido do Brasil é o 2, noticiado em abril de 2025.
 
 ### Preciso de seguro saúde na Austrália?
 
