@@ -125,7 +125,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/apps-and-accounts/
 - [Bentevi](https://bentevi.com.au/): Map of Brazilian businesses
 - [Brazil's honorary consuls](https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/consules-honorarias-1/consules-honorarias): Contacts in other capital cities
 - [Canguaru](https://canguaru.com.au/): Guide to Brazilian food, events and services
-- [Consular Portal: Australia](http://www.portalconsular.itamaraty.gov.br/seu-destino/australia): Brazil's foreign ministry guide for travellers
+- [Consular Portal](https://www.gov.br/mre/pt-br/assuntos/portal-consular): Brazil's foreign ministry guide for travellers
 - [Consulate-General of Brazil in Sydney](https://www.gov.br/mre/pt-br/consulado-sydney): Passports, powers of attorney and registrations
 - [e-consular Sydney](https://ec-sydney.itamaraty.gov.br/): Book consular services
 - [Embassy of Brazil in Canberra](https://www.gov.br/mre/pt-br/embaixada-camberra): Brazil's diplomatic mission in Australia

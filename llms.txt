@@ -20,6 +20,7 @@ Diretório gratuito e bilíngue para brasileiros que vivem ou querem viver na Au
 - [Dicionário de gírias](https://brasileirosnaaustralia.biblioverse.org/girias/): Gírias e termos australianos do dia a dia, com o significado em português e em inglês. Baseado no [dicionário do Austrália Para Todos](https://australiaparatodos.wordpress.com/2025/01/29/dicionario-de-termos-e-girias-australianas/). (138 termos) · [Markdown](https://brasileirosnaaustralia.biblioverse.org/girias/index.md)
 - [Vídeos](https://brasileirosnaaustralia.biblioverse.org/videos/): Vídeos curtos do Julio sobre a Austrália para brasileiros: comparações, curiosidades e o que ninguém conta antes da mudança. Toque para assistir no Instagram. (3 vídeos) · [Markdown](https://brasileirosnaaustralia.biblioverse.org/videos/index.md)
 - [Sobre](https://brasileirosnaaustralia.biblioverse.org/sobre/): Quem fez o Brasileiros na Austrália, por que o diretório existe e outros projetos para conhecer o Brasil e a Austrália. · [Markdown](https://brasileirosnaaustralia.biblioverse.org/sobre/index.md)
+- [Privacidade](https://brasileirosnaaustralia.biblioverse.org/privacidade/): O que este site registra, de onde vem a lista de criadores e como pedir correção ou retirada. · [Markdown](https://brasileirosnaaustralia.biblioverse.org/privacidade/index.md)
 
 ## Perguntas frequentes
 
@@ -47,6 +48,7 @@ Respostas curtas com base no guia acima. Valores conferidos em dezembro de 2026;
 - [Aussie slang dictionary](https://brasileirosnaaustralia.biblioverse.org/en/slang/): Everyday Aussie slang and terms, with meanings in English and Portuguese. Based on the [Austrália Para Todos dictionary](https://australiaparatodos.wordpress.com/2025/01/29/dicionario-de-termos-e-girias-australianas/) (in Portuguese). · [Markdown](https://brasileirosnaaustralia.biblioverse.org/en/slang/index.md)
 - [Videos](https://brasileirosnaaustralia.biblioverse.org/en/videos/): Julio's short videos about Australia for Brazilians: comparisons, fun facts and the stuff nobody tells you before the move. Tap to watch on Instagram (videos are in Portuguese). · [Markdown](https://brasileirosnaaustralia.biblioverse.org/en/videos/index.md)
 - [About](https://brasileirosnaaustralia.biblioverse.org/en/about/): Who made Brazilians in Australia, why the directory exists and other projects about Brazil and Australia. · [Markdown](https://brasileirosnaaustralia.biblioverse.org/en/about/index.md)
+- [Privacy](https://brasileirosnaaustralia.biblioverse.org/en/privacy/): What this site records, where the creators list comes from and how to ask for a correction or removal. · [Markdown](https://brasileirosnaaustralia.biblioverse.org/en/privacy/index.md)
 
 ## Optional
 

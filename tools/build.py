@@ -34,10 +34,12 @@ PAGES = [('criadores', '', '', 'CollectionPage'),
          ('guia', 'guia-de-chegada/', 'arrival-guide/', 'WebPage'),
          ('dicionario', 'girias/', 'slang/', 'CollectionPage'),
          ('reels', 'videos/', 'videos/', 'CollectionPage'),
-         ('sobre', 'sobre/', 'about/', 'AboutPage')]
+         ('sobre', 'sobre/', 'about/', 'AboutPage'),
+         ('privacidade', 'privacidade/', 'privacy/', 'WebPage')]
 SLUG = {k: {'pt': pt, 'en': 'en/' + en} for k, pt, en, _ in PAGES}
 KIND = {k: t for k, _, _, t in PAGES}
-TAB_ORDER = [k for k, *_ in PAGES]
+PAGE_ORDER = [k for k, *_ in PAGES]
+TAB_ORDER = [k for k in PAGE_ORDER if k != 'privacidade']  # a privacidade não tem aba: o link fica no rodapé
 path = lambda k, lang: '/' + SLUG[k][lang]
 url = lambda k, lang: BASE + SLUG[k][lang]
 
@@ -70,10 +72,11 @@ window.__BNA=function(lang){LANG=lang;renderAll();return{
 DUMP = r'''<pre id="o"></pre><script>
 const inl=el=>[...el.childNodes].map(n=>n.nodeType===3?n.textContent:n.nodeType!==1?"":n.tagName==="A"?`[${n.textContent.trim()}](${n.href})`:n.tagName==="B"||n.tagName==="STRONG"?`**${inl(n).trim()}**`:inl(n)).join("").replace(/\s+/g," ");
 function md(el){const o=[];for(const c of el.children){const t=c.tagName;
-  if(t==="H4")o.push("#### "+inl(c).trim());
+  if(t==="H2")o.push("### "+inl(c).trim());
+  else if(t==="H3")o.push("#### "+inl(c).trim());
   else if(t==="UL"||t==="OL")o.push([...c.children].map(li=>"- "+inl(li).trim()).join("\n"));
   else if(t==="DIV"&&c.classList.contains("phones"))o.push([...c.children].map(x=>`- **${txt(x.querySelector("b"))}**: ${txt(x.querySelector("span"))}`).join("\n"));
-  else if(t==="DIV"&&[...c.children].some(x=>/^(H4|P|UL|OL|DIV)$/.test(x.tagName)))o.push(md(c));
+  else if(t==="DIV"&&[...c.children].some(x=>/^(H2|H3|P|UL|OL|DIV)$/.test(x.tagName)))o.push(md(c));
   else{const s=inl(c).trim();if(s)o.push(s)}}
   return o.filter(Boolean).join("\n\n")}
 const txt=el=>el?inl(el).trim():"";
@@ -89,12 +92,13 @@ for(const lang of ["pt","en"]){
     notes:[...s.querySelectorAll(".costbox p.src, .popcard p.src")].map(txt),
     src:[...s.querySelectorAll(".fsrc a")].map(a=>[a.textContent.trim(),a.href])}});
   d.tabs=Object.fromEntries([...document.querySelectorAll(".tab")].map(t=>[t.dataset.tab,t.textContent.trim()]));
-  d.guide=[...document.querySelectorAll("#guide details")].map(x=>({t:txt(x.querySelector("summary h3")),s:txt(x.querySelector("summary p")),
-    h:[...x.querySelectorAll(".leg-body h4")].map(txt),body:md(x.querySelector(".leg-body"))}));
+  d.guide=[...document.querySelectorAll("#guide details")].map(x=>({t:txt(x.querySelector("summary h2")),s:txt(x.querySelector("summary p")),
+    h:[...x.querySelectorAll(".leg-body h3")].map(txt),body:md(x.querySelector(".leg-body"))}));
   d.join=[txt(document.querySelector("#criadores .join h3")),txt(document.querySelector("#criadores .join p"))];
   d.notice=txt(document.querySelector("#criadores .notice"));
-  d.faqh=txt(document.querySelector("#faq h3"));d.faqp=txt(document.querySelector("#faq .faq-note"));
+  d.faqh=txt(document.querySelector("#faq h2"));d.faqp=txt(document.querySelector("#faq .faq-note"));
   d.faq=[...document.querySelectorAll("#faq details")].map(x=>[txt(x.querySelector("summary")),txt(x.querySelector("p"))]);
+  d.priv=md(document.querySelector("#privacidade .prose"));
   d.about={label:txt(document.querySelector("#sobre .about-id .label")),name:txt(document.querySelector("#sobre .about-id h2")),
     role:txt(document.querySelector("#sobre .role")),body:[...document.querySelectorAll("#sobre .about-body > p:not(.label)")].map(txt)};
   d.html={sections:{},hero:document.querySelector(".hero").outerHTML,footer:document.querySelector("footer .wrap").innerHTML,
@@ -186,6 +190,8 @@ META = {
                      'Short videos about Australia for Brazilians: comparisons, fun facts and what nobody tells you before the move.')},
     'sobre': {'pt': ('Sobre | Brasileiros na Austrália', 'Quem fez o Brasileiros na Austrália, por que o diretório existe e outros projetos para conhecer o Brasil e a Austrália.'),
               'en': ('About | Brazilians in Australia', 'Who made Brazilians in Australia, why the directory exists and other projects about Brazil and Australia.')},
+    'privacidade': {'pt': ('Privacidade | Brasileiros na Austrália', 'O que o Brasileiros na Austrália registra, de onde vem a lista de criadores, como pedir correção ou retirada e quais serviços de terceiros o site usa.'),
+                    'en': ('Privacy | Brazilians in Australia', 'What Brazilians in Australia records, where the creators list comes from, how to ask for a correction or removal and which third-party services the site uses.')},
 }
 
 
@@ -195,7 +201,7 @@ def h1(k, lang):  # título visível da página
     return DATA[lang]['sec'][k]['h']
 
 
-def label(k, lang): return DATA[lang]['tabs'][k]
+def label(k, lang): return DATA[lang]['tabs'].get(k) or h1(k, lang)
 
 
 # ------------------------------------------------------------------ Markdown (llms-full e uma versão por página)
@@ -269,6 +275,8 @@ def md_section(d, lang, k):
     elif k == 'sobre':
         a = d['about']
         o += [f"## {h1('sobre', lang)}", '', f'Link: {url("sobre", lang)}', '', f"{a['label']}: {a['name']}. {a['role']}", ''] + [p + '\n' for p in a['body']]
+    elif k == 'privacidade':
+        o += head() + [re.sub(r'file:///[^)#]*#contato-lista', url('criadores', lang) + '#contato-lista', d['priv']), '']
     return o
 
 
@@ -280,7 +288,7 @@ def full(d, lang):
     name = 'Brasileiros na Austrália' if lang == 'pt' else 'Brasileiros na Austrália (Brazilians in Australia)'
     out = [f"# {name}", '', f"> {d['lede']}", '', d['lede2'], '',
            f"{w['other']}: {w['full_other']}. " + ' '.join(d['footer'][1:]), '']
-    for k in TAB_ORDER:
+    for k in PAGE_ORDER:
         out += md_section(d, lang, k) + ['']
     return tidy(out)
 
@@ -298,7 +306,7 @@ def index_md():
     p, e, s = P, E, P['sec']
     cnt = {'criadores': f"{N['criadores']} criadores", 'agencias': f"{N['agencias']} agências",
            'apps': f"{N['apps']} apps e serviços, {N['perfis']} perfis", 'cidades': f"{N['cidades']} cidades comparadas",
-           'guia': f"{N['guia']} etapas e perguntas frequentes", 'dicionario': f"{N['dicionario']} termos", 'reels': f"{N['reels']} vídeos", 'fatos': '', 'sobre': ''}
+           'guia': f"{N['guia']} etapas e perguntas frequentes", 'dicionario': f"{N['dicionario']} termos", 'reels': f"{N['reels']} vídeos", 'fatos': '', 'sobre': '', 'privacidade': ''}
     o = ['# Brasileiros na Austrália', '', f"> {p['lede']}", '',
          'Diretório gratuito e bilíngue para brasileiros que vivem ou querem viver na Austrália, parte da BiblioVerse. '
          'Cada seção é uma página própria: o português (pt-BR) fica na raiz e o inglês (en-AU) em /en/. '
@@ -308,12 +316,12 @@ def index_md():
          f'- [Conteúdo completo em português]({BASE}llms-full.txt): todos os criadores por cidade, agências, apps, perfis, fatos, cidades, guia de chegada, dicionário e vídeos',
          f'- [Full content in English]({BASE}llms-full-en.txt): the same content in English', '',
          '## Páginas', '']
-    for k in TAB_ORDER:
+    for k in PAGE_ORDER:
         desc = s[k]['p'] if k != 'sobre' else META['sobre']['pt'][1]
         o.append(f"- [{h1(k, 'pt')}]({url(k, 'pt')}): {desc}" + (f" ({cnt[k]})" if cnt[k] else '') + f" · [Markdown]({url(k, 'pt')}index.md)")
     o += ['', f"## {p['faqh']}", '', f"{p['faqp']} Link: {url('guia', 'pt')}#faq", ''] + [f'- **{q}** {a}' for q, a in p['faq']]
     o += ['', '## In English', '']
-    for k in TAB_ORDER:
+    for k in PAGE_ORDER:
         desc = e['sec'][k]['p'] if k != 'sobre' else META['sobre']['en'][1]
         o.append(f"- [{h1(k, 'en')}]({url(k, 'en')}): {desc} · [Markdown]({url(k, 'en')}index.md)")
     o += ['', '## Optional', '',
@@ -344,6 +352,7 @@ WEBSITE = {'@type': 'WebSite', '@id': BASE + '#website', 'name': 'Brasileiros na
            'url': BASE, 'inLanguage': ['pt-BR', 'en-AU'],
            'description': META['criadores']['pt'][1], 'author': {'@id': AUTHOR['@id']}, 'publisher': {'@id': PUBLISHER['@id']}}
 LANGTAG = {'pt': 'pt-BR', 'en': 'en-AU'}
+OG = {'pt': BASE + 'og-image.png', 'en': BASE + 'og-image-en.png'}  # desenhadas por tools/og.py
 
 
 def main_entity(k, lang):
@@ -402,7 +411,7 @@ def jsonld(k, lang):
     ents = main_entity(k, lang)
     page = {'@type': KIND[k], '@id': u + '#webpage', 'url': u, 'name': META[k][lang][0], 'description': META[k][lang][1],
             'inLanguage': LANGTAG[lang], 'isPartOf': {'@id': WEBSITE['@id']}, 'datePublished': PUBLISHED, 'dateModified': TODAY,
-            'author': {'@id': AUTHOR['@id']}, 'publisher': {'@id': PUBLISHER['@id']}, 'image': BASE + 'og-image.png',
+            'author': {'@id': AUTHOR['@id']}, 'publisher': {'@id': PUBLISHER['@id']}, 'image': OG[lang],
             'about': [{'@type': 'Country', 'name': 'Austrália' if lang == 'pt' else 'Australia', 'sameAs': 'https://www.wikidata.org/wiki/Q408'},
                       {'@type': 'Thing', 'name': 'Imigração brasileira na Austrália' if lang == 'pt' else 'Brazilian migration to Australia'}],
             'audience': {'@type': 'Audience', 'audienceType': 'Brasileiros que vivem ou querem viver na Austrália' if lang == 'pt'
@@ -458,6 +467,10 @@ BVBAR = re.search(r'<!-- BiblioVerse Superbar -->\n<nav id="bvbar".*?</nav>', sr
 BEACON = re.search(r'<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->', src, re.S).group(0)
 
 
+def local(h, lang):  # âncoras do arquivo-fonte (uma página só) viram endereços das páginas
+    return h.replace('href="#privacidade"', f'href="{path("privacidade", lang)}"').replace('href="#contato-lista"', f'href="{path("criadores", lang)}#contato-lista"')
+
+
 def clean(h):
     h = re.sub(r'\s(?:data-i18n|data-ph-en|data-ph-pt|data-aria-en|data-aria-pt)="[^"]*"', '', h)
     return h
@@ -502,14 +515,14 @@ def head(k, lang, extra=''):
 <meta property="og:url" content="{u}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{BASE}og-image.png">
+<meta property="og:image" content="{OG[lang]}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(W[lang]['site'])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{BASE}og-image.png">
+<meta name="twitter:image" content="{OG[lang]}">
 <script type="application/ld+json">{jsonld(k, lang)}</script>
 {FONTS}
 <link rel="stylesheet" href="/assets/site.css?v={CSSV}">
@@ -545,7 +558,7 @@ def crumbs(k, lang):
 
 
 def section(k, lang):
-    h = clean(DATA[lang]['html']['sections'][k])
+    h = local(clean(DATA[lang]['html']['sections'][k]), lang)
     h = re.sub(r'^<section id="(\w+)"[^>]*>', r'<section id="\1" class="wrap">', h)
     if k == 'criadores':
         return h
@@ -562,7 +575,7 @@ def section(k, lang):
 
 
 def footer(lang):
-    return f'<footer>\n  <div class="wrap">{clean(DATA[lang]["html"]["footer"]).strip()}</div>\n</footer>'
+    return f'<footer>\n  <div class="wrap">{local(clean(DATA[lang]["html"]["footer"]), lang).strip()}</div>\n</footer>'
 
 
 def page(k, lang):
@@ -585,11 +598,11 @@ def page(k, lang):
 
 
 for lang in ('pt', 'en'):
-    for k in TAB_ORDER:
+    for k in PAGE_ORDER:
         rel = SLUG[k][lang]
         write(rel + 'index.html', page(k, lang), quiet=True)
         write(rel + 'index.md', page_md(k, lang), quiet=True)
-print(f'páginas: {len(TAB_ORDER) * 2} HTML + {len(TAB_ORDER) * 2} Markdown')
+print(f'páginas: {len(PAGE_ORDER) * 2} HTML + {len(PAGE_ORDER) * 2} Markdown')
 
 # 404: GitHub Pages serve este arquivo para endereços que não existem
 links = lambda lang: '\n'.join(f'<li><a href="{path(k, lang)}">{esc(h1(k, lang) if k != "criadores" else label(k, lang))}</a></li>' for k in TAB_ORDER)
@@ -620,7 +633,7 @@ write('404.html', nf)
 
 # ------------------------------------------------------------------ sitemap com hreflang
 rows = []
-for k in TAB_ORDER:
+for k in PAGE_ORDER:
     alts = (f'    <xhtml:link rel="alternate" hreflang="pt" href="{url(k, "pt")}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="en" href="{url(k, "en")}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url(k, "pt")}"/>\n')

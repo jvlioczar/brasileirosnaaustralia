@@ -849,7 +849,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/apps-and-accounts/
 - [Bentevi](https://bentevi.com.au/): Map of Brazilian businesses
 - [Brazil's honorary consuls](https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/consules-honorarias-1/consules-honorarias): Contacts in other capital cities
 - [Canguaru](https://canguaru.com.au/): Guide to Brazilian food, events and services
-- [Consular Portal: Australia](http://www.portalconsular.itamaraty.gov.br/seu-destino/australia): Brazil's foreign ministry guide for travellers
+- [Consular Portal](https://www.gov.br/mre/pt-br/assuntos/portal-consular): Brazil's foreign ministry guide for travellers
 - [Consulate-General of Brazil in Sydney](https://www.gov.br/mre/pt-br/consulado-sydney): Passports, powers of attorney and registrations
 - [e-consular Sydney](https://ec-sydney.itamaraty.gov.br/): Book consular services
 - [Embassy of Brazil in Canberra](https://www.gov.br/mre/pt-br/embaixada-camberra): Brazil's diplomatic mission in Australia
@@ -1853,3 +1853,43 @@ Who made this site: Julio Cesar Prava. Graphic designer and content creator. A B
 He's spent more than 14 years creating content and organising information for the people who need it. On his G'day Julio account, he shares tips on studying, working and living in Australia, talks a bit about his own journey, reflects on the country and what it's like to live here, and posts some light-hearted videos too.
 
 This directory grew out of the lists he's been putting together since 2025: Brazilian creators, agencies and the apps the community actually uses, now all in one place, with filters.
+
+## Privacy
+
+What this site records, where the creators list comes from and how to ask for a correction or removal.
+
+Link: https://brasileirosnaaustralia.biblioverse.org/en/privacy/
+
+**In short:** there is no sign-up, login or advertising. We count visits, and the creators list is public. Anyone on it can ask for a correction or removal.
+
+### Visits
+
+We use [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) to count visits. According to Cloudflare, it does this without cookies.
+
+### What stays in your browser
+
+The site keeps one thing in your browser: whether you have already seen the yellow menu tip, so it doesn't show again. It isn't sent to us, and you can delete it by clearing the site's data in your browser.
+
+Searches, filters and your answers in the city comparison run in your own browser. They are not sent or stored.
+
+### The creators list
+
+For each person, the list shows their name, Instagram handle, the kinds of content they make and their city, when we know it. It also marks who is Australian. It grew out of lists put together since 2025, and new names come in through the form and by message.
+
+This information is public: it appears on the creators page and in the text versions of the site, which search engines and other services can read.
+
+### Correct your details or leave the list
+
+Fill in the [form](https://forms.gle/o2tAx3KwLKXRkrL68) or use the contact [at the end of the creators page](https://brasileirosnaaustralia.biblioverse.org/en/#contato-lista).
+
+### The form
+
+The form belongs to Google and opens on another page. It receives what you write and submit, such as your @, the city you live in and the kinds of content you make. [Google's privacy policy](https://policies.google.com/privacy?hl=en) also applies.
+
+### Other services
+
+The site is hosted on GitHub Pages, its fonts come from Google Fonts and the bar at the top comes from BiblioVerse. To deliver the files, these services receive your device's IP address, as happens on any website.
+
+Links to Instagram, apps, agencies and other sites take you away from here. Their own rules apply there.
+
+Text from 24 December 2026.

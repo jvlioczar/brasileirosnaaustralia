@@ -128,7 +128,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/apps-e-perfis/
 - [Cônsules honorários do Brasil](https://www.gov.br/mre/pt-br/consulado-sydney/quem_somos/consules-honorarias-1/consules-honorarias): Contatos em outras capitais
 - [e-consular Sydney](https://ec-sydney.itamaraty.gov.br/): Agendar serviços consulares
 - [Embaixada do Brasil em Camberra](https://www.gov.br/mre/pt-br/embaixada-camberra): Representação do Brasil na Austrália
-- [Portal Consular: Austrália](http://www.portalconsular.itamaraty.gov.br/seu-destino/australia): Guia do Itamaraty para quem vai
+- [Portal Consular](https://www.gov.br/mre/pt-br/assuntos/portal-consular): Guia do Itamaraty para quem vai
 - [SBS em Português](https://www.sbs.com.au/language/portuguese/pt): Notícias e podcasts em português
 
 #### Blogs brasileiros

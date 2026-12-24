@@ -90,4 +90,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://brasileirosnaaustralia.biblioverse.org/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://brasileirosnaaustralia.biblioverse.org/sobre/"/>
   </url>
+  <url><loc>https://brasileirosnaaustralia.biblioverse.org/privacidade/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brasileirosnaaustralia.biblioverse.org/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brasileirosnaaustralia.biblioverse.org/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brasileirosnaaustralia.biblioverse.org/privacidade/"/>
+  </url>
+  <url><loc>https://brasileirosnaaustralia.biblioverse.org/en/privacy/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brasileirosnaaustralia.biblioverse.org/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brasileirosnaaustralia.biblioverse.org/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brasileirosnaaustralia.biblioverse.org/privacidade/"/>
+  </url>
 </urlset>
