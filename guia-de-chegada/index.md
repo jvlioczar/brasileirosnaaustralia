@@ -18,7 +18,7 @@ _Visto, seguro saúde e a saída fiscal do Brasil_
 
 #### Visto de estudante (subclass 500)
 
-Taxa base desde 1º de julho de 2026: A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Durante as aulas o limite é 48 h por quinzena de trabalho; nas férias oficiais do curso não há limite. Desde 28 de novembro de 2026, quem pede de dentro da Austrália paga mais A$ 1.500 por pessoa, com poucas exceções.
+Taxa base desde 1º de julho de 2026: A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Durante as aulas o limite é 48 h por quinzena de trabalho; nas férias oficiais do curso não há limite. Em geral, só dá para trabalhar depois que o curso começa. Quem faz mestrado de pesquisa ou doutorado não tem limite de horas a partir daí. Desde 28 de novembro de 2026, quem pede de dentro da Austrália paga mais A$ 1.500 por pessoa. Curso só de inglês (ELICOS) e curso non-award são isentos; em pacote de inglês com outro curso, confira o valor no ImmiAccount. Confirme as regras na [página do visto no Home Affairs](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500).
 
 #### Work and Holiday (subclass 462)
 
@@ -38,9 +38,9 @@ O Brasil não tem acordo de reciprocidade com o Medicare. Estudante precisa de O
 
 #### No Brasil, antes de sair
 
-- Decida se vai fazer a **Comunicação e a Declaração de Saída Definitiva do País** à Receita Federal. Sem ela, você continua residente fiscal no Brasil e segue declarando IR lá.
+- Quem sai do Brasil de vez deve entregar à Receita Federal a **Comunicação de Saída Definitiva** (até o último dia de fevereiro do ano seguinte) e a **Declaração de Saída Definitiva** (no ano seguinte, no prazo do IR). Quem sai por um tempo passa a ser não residente ao completar **12 meses seguidos** fora e precisa entregar as duas a partir daí. A declaração em atraso tem multa mínima de R$ 165,74. Confirme as regras e os prazos na [Receita Federal](https://www.gov.br/pt-br/servicos/comunicar-saida-definitiva-do-pais).
 - Deixe uma procuração com alguém de confiança e mantenha o CPF regular.
-- Mantenha a conta brasileira ativa: Pix, gov.br e bancos ainda vão depender dela.
+- Fale com o banco sobre a sua conta brasileira antes de sair e pergunte se será preciso trocar para uma conta de não residente. Ao virar não residente, você deve avisar bancos, corretoras e outras fontes pagadoras no Brasil. Quem tem MEI precisa dar baixa ou pedir o desenquadramento.
 - Leve diplomas, históricos e a CNH, se possível com tradução para o inglês.
 
 Fontes: Home Affairs (immi.homeaffairs.gov.au), SBS em Português, Receita Federal.
@@ -77,7 +77,7 @@ CBR · ACT**MyWay+**Canberra
 
 HBA · TAS**Greencard**Hobart e Tasmânia
 
-Na maioria das cidades também dá para pagar encostando o cartão de débito ou o celular. Estudantes podem ter desconto: confira as regras do seu estado.
+Na maioria das cidades também dá para pagar encostando o cartão de débito ou o celular. Na Tasmânia, os ônibus são gratuitos até 30 de junho de 2027. Estudantes podem ter desconto: confira as regras do seu estado.
 
 ### 3. Trabalho
 
@@ -89,7 +89,7 @@ A$ 26,44 por hora desde 1º de julho de 2026. Trabalhadores casuais recebem 25% 
 
 #### Superannuation
 
-O empregador deposita 12% do seu salário num fundo de aposentadoria (super). Quem sai da Austrália de vez pode pedir o resgate (DASP).
+O empregador deposita 12% do seu salário num fundo de aposentadoria (super). Quem sai da Austrália de vez, com o visto vencido ou cancelado, pode pedir o resgate (DASP). O imposto é alto: em geral 35%, ou 65% se houve contribuição com visto Work and Holiday. Confirme na [ATO](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp).
 
 #### ABN
 
@@ -107,7 +107,7 @@ _Quarto, aluguel e bond_
 
 O primeiro passo costuma ser um quarto compartilhado (Flatmates, Gumtree, grupos de brasileiros). Para alugar um imóvel inteiro, os portais são realestate.com.au e Domain.
 
-- O **bond** (caução) costuma ser de até 4 semanas de aluguel e deve ser depositado no órgão do estado, não ficar com o dono do imóvel.
+- O **bond** (caução) costuma ser de até 4 semanas de aluguel e, na maior parte do país, deve ser depositado no órgão do estado, não ficar com o dono do imóvel. No Northern Territory, a imobiliária ou o proprietário guarda o valor em conta de custódia (trust).
 - Faça a vistoria de entrada (entry condition report) com fotos. Ela protege seu bond na saída.
 - Nunca pague nada antes de ver o imóvel ou falar com quem anuncia. Golpe com quarto é comum.
 
@@ -142,7 +142,7 @@ O ano fiscal vai de 1º jul a 30 jun. Quem trabalhou declara até 31 de outubro,
 
 #### No Brasil
 
-Se você **não** fez a saída definitiva, continua obrigado a declarar o IRPF no Brasil e informar a renda de fora, compensando o imposto já pago na Austrália conforme as regras da Receita.
+Enquanto você for residente fiscal no Brasil, a renda ganha na Austrália entra no IRPF de lá, se você for obrigado a declarar. Ao completar 12 meses seguidos fora, você passa a ser não residente e precisa entregar a [Declaração de Saída Definitiva](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/dsdp); em atraso, há multa. A Austrália não está na [lista de acordos da Receita](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/acordos-internacionais/acordos-para-evitar-a-dupla-tributacao/acordos-para-evitar-a-dupla-tributacao-e-prevenir-a-evasao-fiscal) contra a dupla tributação. Sem acordo, o imposto pago aqui só pode ser descontado lá se houver reciprocidade, e quem precisa comprovar é você. Confirme com um contador antes de contar com esse desconto.
 
 Fontes: ATO (ato.gov.au), Receita Federal. Na dúvida, fale com um contador que atenda brasileiros.
 
@@ -152,7 +152,7 @@ _Dirigir, comprar e transferir_
 
 #### Posso dirigir com a CNH brasileira?
 
-Com visto temporário, em geral sim, desde que a CNH esteja válida e em inglês ou com tradução oficial (ou acompanhada da Permissão Internacional para Dirigir). Regras e prazos variam por estado: confira no órgão de trânsito (TMR em QLD, Service NSW, VicRoads, Transport WA). Em NSW, quem chegou desde 1º de julho de 2023 e vai morar lá por mais de seis meses precisa tirar a licença local em até seis meses. Em Victoria, o limite também é de seis meses.
+Com visto temporário, em geral sim, desde que a CNH esteja válida e em inglês ou com tradução oficial (ou acompanhada da Permissão Internacional para Dirigir). Regras e prazos variam por estado: confira no órgão de trânsito (TMR em QLD, Service NSW, VicRoads, Transport WA). Em NSW, quem chegou desde 1º de julho de 2023 e vai morar lá por mais de seis meses precisa tirar a licença local em até seis meses. Em Victoria, o limite também é de seis meses. No Northern Territory (Darwin), são três meses.
 
 #### Comprando um usado
 
@@ -173,7 +173,7 @@ _myGov, myID, VEVO e consulado_
 - **myID**: identidade digital do governo, usada para entrar no myGov e na ATO.
 - **VEVO**: consulta oficial do seu visto e das condições dele. Empregadores podem pedir.
 - **100 points of ID**: banco, aluguel e chip pedem documentos que somam 100 pontos. Passaporte vale mais.
-- **Consulado-Geral do Brasil em Sydney** e **Embaixada em Canberra**: passaporte, procurações, registro de nascimento e título de eleitor.
+- **Consulado-Geral do Brasil em Sydney** e **Embaixada em Canberra**: passaporte, procurações, CPF e registros de nascimento e casamento, pedidos pelo e-consular. A Embaixada também faz consulados itinerantes em outras cidades. Título de eleitor não é com eles: peça à Justiça Eleitoral, pela internet ([veja como no gov.br](https://www.gov.br/pt-br/servicos/transferir-domicilio-eleitoral-para-o-exterior)).
 
 ### 9. Renovação de visto
 
@@ -206,14 +206,14 @@ Quem está com **WHV (417 ou 462)**, visto de turista (600) ou Temporary Graduat
 
 - **2º ano**: 3 meses (88 dias) de specified work durante o primeiro visto.
 - **3º ano**: 6 meses de specified work durante o segundo visto.
-- **Muda em 1º de março de 2027**: para pedidos feitos a partir desse dia, o 2º ano exige 4 meses de trabalho, e o 2º e o 3º visto exigem inscrição (A$ 25) e sorteio. O Brasil está na lista. Pedidos feitos até 28 de fevereiro de 2027 seguem as regras atuais. Confira no Home Affairs antes de planejar.
+- **Muda em 1º de março de 2027**: para pedidos feitos a partir desse dia, o 2º ano exige 4 meses (120 dias) de trabalho, e o 2º e o 3º visto exigem inscrição (A$ 25, sem reembolso) e sorteio. O Brasil está na lista. As inscrições vão de 1º de dezembro de 2026 a 14 de junho de 2027, no ImmiAccount, e o primeiro sorteio está marcado para 18 de janeiro de 2027. Dá para se inscrever antes de terminar o trabalho, e o que você fizer antes de março conta. Faça uma inscrição só: repetir pode anular a inscrição ou levar à recusa do visto. Quem já cumpriu o trabalho exigido e pede o visto até 28 de fevereiro de 2027 segue as regras atuais, sem sorteio. Confira no [Home Affairs](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) antes de planejar.
 - Vale trabalho em áreas regionais definidas pelo governo: agricultura, pesca, mineração e construção, além de turismo e hospitalidade no norte e em áreas remotas. Confira o CEP (postcode) na lista oficial antes de aceitar a vaga.
 - Precisa ser trabalho pago dentro do award, com payslips e referência do empregador. Trabalho em dinheiro vivo (cash in hand) não conta.
 - Você ainda precisa ter entre 18 e 30 anos no dia do pedido do 2º ou 3º visto.
 
 #### Depois de formado
 
-Quem concluiu um curso de pelo menos 2 anos (CRICOS) pode olhar o **Temporary Graduate (485)**, pedido dentro da Austrália em até 6 meses depois do fim do curso. Hoje o limite é de 35 anos na maioria dos casos e o inglês mínimo é IELTS 6.5 ou equivalente. A taxa base é A$ 5.750 desde 1º de julho de 2026, mais A$ 1.500 por pessoa para quem pede de dentro da Austrália desde 28 de novembro.
+Quem concluiu um curso de pelo menos 2 anos (CRICOS) pode olhar o **Temporary Graduate (485)**, pedido dentro da Austrália em até 6 meses depois do fim do curso. Hoje o limite é de 35 anos na maioria dos casos e o inglês mínimo é IELTS 6.5 ou equivalente. A taxa base é A$ 5.750 desde 1º de julho de 2026, mais A$ 1.500 por pessoa para quem pede de dentro da Austrália desde 28 de novembro. Desde 13 de novembro de 2026, a maioria dos pedidos também não pode incluir família. Há exceções, como quem concluiu doutorado com visto de estudante e familiares que já estavam no visto de estudante ou no primeiro 485. Confirme no [Home Affairs](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules).
 
 Fontes: Home Affairs (immi.homeaffairs.gov.au), Migration Amendment (Student Visa Reform) Regulations 2026 e LIN 26/102. As regras de visto mudam com frequência: em caso de dúvida, fale com um agente de migração registrado (MARA).
 
@@ -238,7 +238,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/guia-de-chegada/#faq
 
 ### Quanto custa o visto de estudante para a Austrália?
 
-Desde 1º de julho de 2026, a taxa base é A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Desde 28 de novembro de 2026, quem pede de dentro da Austrália paga mais A$ 1.500 por pessoa, com poucas exceções. Além da taxa, o visto exige OSHC (seguro saúde) e comprovar o custo de vida.
+Desde 1º de julho de 2026, a taxa base é A$ 2.050 para curso de inglês (ELICOS) e A$ 2.500 para graduação, pós e cursos técnicos. Desde 28 de novembro de 2026, quem pede de dentro da Austrália paga mais A$ 1.500 por pessoa; curso só de inglês (ELICOS) e curso non-award são isentos. Confirme o valor no Home Affairs. Além da taxa, o visto exige OSHC (seguro saúde) e comprovar o custo de vida.
 
 ### Quantas horas um estudante pode trabalhar na Austrália?
 
@@ -266,7 +266,7 @@ Depende do que você busca. Sydney tem mais vagas e a maior comunidade brasileir
 
 ### Posso dirigir na Austrália com a CNH brasileira?
 
-Com visto temporário, em geral sim, desde que a CNH esteja válida e em inglês ou com tradução oficial (ou acompanhada da Permissão Internacional para Dirigir). Regras e prazos variam por estado. Em NSW, quem chegou desde 1º de julho de 2023 e vai morar lá por mais de seis meses precisa tirar a licença local em até seis meses. Em Victoria, o limite também é de seis meses.
+Com visto temporário, em geral sim, desde que a CNH esteja válida e em inglês ou com tradução oficial (ou acompanhada da Permissão Internacional para Dirigir). Regras e prazos variam por estado. Em NSW, quem chegou desde 1º de julho de 2023 e vai morar lá por mais de seis meses precisa tirar a licença local em até seis meses. Em Victoria, o limite também é de seis meses. No Northern Territory (Darwin), são três meses.
 
 ### O que é o TFN e como consigo o meu?
 

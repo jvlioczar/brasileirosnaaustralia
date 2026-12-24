@@ -18,7 +18,7 @@ _Visa, health cover and leaving Brazil's tax system_
 
 #### Student visa (subclass 500)
 
-Base application charge from 1 July 2026: A$2,050 for English courses (ELICOS) and A$2,500 for higher education, postgrad and VET courses. While your course is in session you can work up to 48 hours per fortnight; during official course breaks there's no limit. Since 28 November 2026, applying from inside Australia costs an extra A$1,500 per person, with few exceptions.
+Base application charge from 1 July 2026: A$2,050 for English courses (ELICOS) and A$2,500 for higher education, postgrad and VET courses. While your course is in session you can work up to 48 hours per fortnight; during official course breaks there's no limit. In general, you can only work once your course has started. From then on, research master's and PhD students have no hour limit. Since 28 November 2026, applying from inside Australia costs an extra A$1,500 per person. Standalone English courses (ELICOS) and non-award courses are exempt; if you're packaging English with another course, check the amount in ImmiAccount. Confirm the rules on the [Home Affairs visa page](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500).
 
 #### Work and Holiday (subclass 462)
 
@@ -38,9 +38,9 @@ Brazil doesn't have a reciprocal health care agreement with Medicare. Students n
 
 #### In Brazil, before you leave
 
-- Decide whether you'll lodge the **Comunicação e Declaração de Saída Definitiva do País** (notice of permanent departure) with the Receita Federal. Without it, you stay a Brazilian tax resident and keep filing your tax return there.
+- If you're leaving Brazil for good, you must lodge the **Comunicação de Saída Definitiva** (notice of departure, by the last day of February of the following year) and the **Declaração de Saída Definitiva** (departure return, the following year, by the income tax deadline) with the Receita Federal. If you leave temporarily, you become a non-resident once you've been away for **12 months in a row** and need to lodge both from then on. A late return carries a minimum fine of R$165.74. Confirm the rules and deadlines with the [Receita Federal](https://www.gov.br/pt-br/servicos/comunicar-saida-definitiva-do-pais).
 - Leave a power of attorney with someone you trust and keep your CPF in good standing.
-- Keep your Brazilian bank account open: Pix, gov.br and the banks will still rely on it.
+- Talk to your bank about your Brazilian account before you leave and ask whether you'll need to switch to a non-resident account. Once you become a non-resident, you must tell your banks, brokers and anyone else paying you in Brazil. If you have a MEI (sole trader registration), you need to close it or leave the scheme.
 - Bring your degrees, academic transcripts and Brazilian driver's licence (CNH), ideally with English translations.
 
 Sources: Home Affairs (immi.homeaffairs.gov.au), SBS Portuguese, Receita Federal.
@@ -77,7 +77,7 @@ CBR · ACT**MyWay+**Canberra
 
 HBA · TAS**Greencard**Hobart and Tasmania
 
-In most cities you can also tap on with your debit card or phone. Students may get concession fares: check the rules in your state.
+In most cities you can also tap on with your debit card or phone. In Tasmania, buses are free until 30 June 2027. Students may get concession fares: check the rules in your state.
 
 ### 3. Work
 
@@ -89,7 +89,7 @@ A$26.44 an hour from 1 July 2026. Casual workers get 25% on top (casual loading)
 
 #### Superannuation
 
-Your employer pays 12% of your wages into a retirement fund (super). If you leave Australia for good, you can claim it back (DASP).
+Your employer pays 12% of your wages into a retirement fund (super). If you leave Australia for good and your visa has expired or been cancelled, you can claim it back (DASP). The tax is steep: generally 35%, or 65% if any contributions were made on a Work and Holiday visa. Confirm with the [ATO](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp).
 
 #### ABN
 
@@ -107,7 +107,7 @@ _Rooms, renting and bond_
 
 The first step is usually a room in a share house (Flatmates, Gumtree, Brazilian community groups). To rent a whole place, the main sites are realestate.com.au and Domain.
 
-- The **bond** is usually up to 4 weeks' rent and must be lodged with the state authority, not kept by the landlord.
+- The **bond** is usually up to 4 weeks' rent and, in most of the country, must be lodged with the state authority, not kept by the landlord. In the Northern Territory, the agent or landlord holds it in trust.
 - Fill in the entry condition report with photos. It protects your bond when you move out.
 - Never pay anything before you've inspected the place or spoken to whoever is advertising it. Room scams are common.
 
@@ -142,7 +142,7 @@ The financial year runs from 1 July to 30 June. If you worked, lodge your return
 
 #### In Brazil
 
-If you **didn't** lodge the permanent departure notice, you still have to file your IRPF return in Brazil and declare your overseas income, offsetting the tax already paid in Australia under the Receita Federal's rules.
+While you're a Brazilian tax resident, income earned in Australia goes on your IRPF return there, if you're required to file one. Once you've been away for 12 months in a row, you become a non-resident and must lodge the [Declaração de Saída Definitiva](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/dsdp) (departure return); there's a fine if it's late. Australia isn't on the [Receita Federal list of agreements](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/acordos-internacionais/acordos-para-evitar-a-dupla-tributacao/acordos-para-evitar-a-dupla-tributacao-e-prevenir-a-evasao-fiscal) against double taxation. Without an agreement, tax paid here can only be offset there if there is reciprocal treatment, and it's up to you to prove it. Check with an accountant before you count on that offset.
 
 Sources: ATO (ato.gov.au), Receita Federal. If in doubt, talk to an accountant who works with Brazilians.
 
@@ -152,7 +152,7 @@ _Driving, buying and transferring_
 
 #### Can I drive on my Brazilian licence?
 
-On a temporary visa, generally yes, as long as your CNH is current and in English or comes with an official translation (or an International Driving Permit). Rules and time limits vary by state: check with the transport authority (TMR in QLD, Service NSW, VicRoads, Transport WA). In NSW, if you arrived on or after 1 July 2023 and plan to live there for more than six months, you need a NSW licence within six months. Victoria also has a six-month limit.
+On a temporary visa, generally yes, as long as your CNH is current and in English or comes with an official translation (or an International Driving Permit). Rules and time limits vary by state: check with the transport authority (TMR in QLD, Service NSW, VicRoads, Transport WA). In NSW, if you arrived on or after 1 July 2023 and plan to live there for more than six months, you need a NSW licence within six months. Victoria also has a six-month limit. In the Northern Territory (Darwin), it's three months.
 
 #### Buying a used car
 
@@ -173,7 +173,7 @@ _myGov, myID, VEVO and the consulate_
 - **myID**: the government's digital ID, used to sign in to myGov and the ATO.
 - **VEVO**: the official check of your visa and its conditions. Employers may ask for it.
 - **100 points of ID**: banks, rentals and SIM cards ask for documents adding up to 100 points. Your passport is worth the most.
-- **Consulate-General of Brazil in Sydney** and the **Embassy in Canberra**: passports, powers of attorney, birth registration and voter ID.
+- **Consulate-General of Brazil in Sydney** and the **Embassy in Canberra**: passports, powers of attorney, CPF, and birth and marriage registration, requested through e-consular. The Embassy also runs travelling consulates in other cities. They don't handle voter ID: apply online to Brazil's electoral court ([see how on gov.br](https://www.gov.br/pt-br/servicos/transferir-domicilio-eleitoral-para-o-exterior)).
 
 ### 9. Renewing your visa
 
@@ -206,14 +206,14 @@ People on a **WHV (417 or 462)**, a visitor visa (600) or a Temporary Graduate v
 
 - **2nd year**: 3 months (88 days) of specified work on your first visa.
 - **3rd year**: 6 months of specified work on your second visa.
-- **Changing on 1 March 2027**: for applications made from that day, the 2nd year requires 4 months of work, and 2nd and 3rd visas require registration (A$25) and a ballot. Brazil is on the list. Applications made by 28 February 2027 follow the current rules. Check Home Affairs before you plan.
+- **Changing on 1 March 2027**: for applications made from that day, the 2nd year requires 4 months (120 days) of work, and 2nd and 3rd visas require registration (A$25, non-refundable) and a ballot. Brazil is on the list. Registrations run from 1 December 2026 to 14 June 2027 in ImmiAccount, and the first draw is scheduled for 18 January 2027. You can register before you finish your work, and work done before March counts. Register only once: a repeat can void your registration or get your visa refused. If you've already done the required work and apply by 28 February 2027, the current rules apply, with no ballot. Check [Home Affairs](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) before you plan.
 - It has to be in the regional areas the government lists: farming, fishing, mining and construction, plus tourism and hospitality in northern and remote Australia. Check the postcode on the official list before you take the job.
 - The work must be paid at award rates, with payslips and an employer reference. Cash-in-hand work doesn't count.
 - You still need to be aged 18 to 30 on the day you apply for your second or third visa.
 
 #### After you graduate
 
-If you've finished a CRICOS course of at least 2 years, look at the **Temporary Graduate visa (485)**, applied for onshore within 6 months of finishing. Right now the age limit is 35 in most cases and the minimum English is IELTS 6.5 or equivalent. The base charge is A$5,750 since 1 July 2026, plus A$1,500 per person if you apply from inside Australia since 28 November.
+If you've finished a CRICOS course of at least 2 years, look at the **Temporary Graduate visa (485)**, applied for onshore within 6 months of finishing. Right now the age limit is 35 in most cases and the minimum English is IELTS 6.5 or equivalent. The base charge is A$5,750 since 1 July 2026, plus A$1,500 per person if you apply from inside Australia since 28 November. Since 13 November 2026, most applications can't include family members either. There are exceptions, such as people who completed a PhD on a student visa and family members already on your student visa or first 485. Confirm with [Home Affairs](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules).
 
 Sources: Home Affairs (immi.homeaffairs.gov.au), Migration Amendment (Student Visa Reform) Regulations 2026 and LIN 26/102. Visa rules change often: if in doubt, talk to a registered migration agent (MARA).
 
@@ -238,7 +238,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/arrival-guide/#faq
 
 ### How much does an Australian student visa cost?
 
-Since 1 July 2026 the base fee is A$2,050 for English courses (ELICOS) and A$2,500 for degrees, postgraduate and vocational courses. Since 28 November 2026, applying from inside Australia costs an extra A$1,500 per person, with few exceptions. On top of the fee you need OSHC (health cover) and proof of living costs.
+Since 1 July 2026 the base fee is A$2,050 for English courses (ELICOS) and A$2,500 for degrees, postgraduate and vocational courses. Since 28 November 2026, applying from inside Australia costs an extra A$1,500 per person; standalone English courses (ELICOS) and non-award courses are exempt. Confirm the amount with Home Affairs. On top of the fee you need OSHC (health cover) and proof of living costs.
 
 ### How many hours can a student work in Australia?
 
@@ -266,7 +266,7 @@ It depends on what you want. Sydney has the most jobs and the biggest Brazilian 
 
 ### Can I drive in Australia with a Brazilian licence?
 
-On a temporary visa, generally yes, as long as the licence is valid and in English or with an official translation (or accompanied by an International Driving Permit). Rules and time limits vary by state. In NSW, if you arrived on or after 1 July 2023 and plan to live there for more than six months, you need a NSW licence within six months. Victoria also has a six-month limit.
+On a temporary visa, generally yes, as long as the licence is valid and in English or with an official translation (or accompanied by an International Driving Permit). Rules and time limits vary by state. In NSW, if you arrived on or after 1 July 2023 and plan to live there for more than six months, you need a NSW licence within six months. Victoria also has a six-month limit. In the Northern Territory (Darwin), it's three months.
 
 ### What is a TFN and how do I get one?
 

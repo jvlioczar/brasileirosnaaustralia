@@ -15,7 +15,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/which-city/
 ### Sydney (SYD · NSW)
 
 - Unit rent per week: A$ 780
-- Population: 5.5m
+- Population: 5.6m
 - Max temperature in January and July: 26° · 17°
 - Visa: Major city
 - Jobs: 5/5 · Brazilian community: 5/5
@@ -26,7 +26,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/which-city/
 ### Melbourne (MEL · VIC)
 
 - Unit rent per week: A$ 600
-- Population: 5.3m
+- Population: 5.4m
 - Max temperature in January and July: 26° · 14°
 - Visa: Major city
 - Jobs: 5/5 · Brazilian community: 3/5
@@ -37,7 +37,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/which-city/
 ### Brisbane (BNE · QLD)
 
 - Unit rent per week: A$ 660
-- Population: 2.7m
+- Population: 2.8m
 - Max temperature in January and July: 30° · 22°
 - Visa: Major city
 - Jobs: 4/5 · Brazilian community: 4/5
@@ -48,7 +48,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/which-city/
 ### Perth (PER · WA)
 
 - Unit rent per week: A$ 700
-- Population: 2.3m
+- Population: 2.5m
 - Max temperature in January and July: 31° · 19°
 - Visa: Regional (Cat. 2)
 - Jobs: 4/5 · Brazilian community: 3/5
@@ -59,7 +59,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/which-city/
 ### Adelaide (ADL · SA)
 
 - Unit rent per week: A$ 550
-- Population: 1.4m
+- Population: 1.5m
 - Max temperature in January and July: 29° · 15°
 - Visa: Regional (Cat. 2)
 - Jobs: 3/5 · Brazilian community: 2/5

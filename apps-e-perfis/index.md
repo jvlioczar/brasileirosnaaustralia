@@ -33,9 +33,9 @@ Link: https://brasileirosnaaustralia.biblioverse.org/apps-e-perfis/
 - [CRICOS](https://cricos.education.gov.au/): Conferir se a escola e o curso são registrados
 - [Custo de vida](https://costofliving.studyaustralia.gov.au/): Calculadora oficial
 - [Insider Guides](https://insiderguides.com.au/): Guias práticos
-- [Study Australia](https://www.studyaustralia.gov.au/pt): Portal oficial do estudante
+- [Study Australia](https://www.studyaustralia.gov.au/en): Portal oficial do estudante
 - [Study Melbourne](https://www.studymelbourne.vic.gov.au/): Estudar em Victoria
-- [Study NSW](https://www.study.sydney/): Estudar em Sydney e NSW
+- [Study NSW](https://www.study.nsw.gov.au/): Estudar em Sydney e NSW
 - [Study Queensland](https://www.studyqueensland.qld.gov.au/): Estudar em QLD
 - [StudyAdelaide](https://studyadelaide.com/): Estudar em Adelaide
 - [StudyPerth](https://www.studyperth.com.au/): Estudar em Perth
@@ -82,7 +82,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/apps-e-perfis/
 
 - [13cabs](https://www.13cabs.com.au/): Táxi
 - [Adelaide Metro](https://www.adelaidemetro.com.au/): Adelaide
-- [DiDi](https://australia.didiglobal.com/): Carro por aplicativo
+- [DiDi](https://web.didiglobal.com/au/): Carro por aplicativo
 - [EasyPark](https://www.easypark.com/en-au): Estacionamento
 - [Metro Tasmania](https://www.metrotas.com.au/): Hobart
 - [Opal](https://transportnsw.info/tickets-fares/opal): Sydney e NSW
@@ -99,7 +99,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/apps-e-perfis/
 - [EatClub](https://eatclub.com.au/): Descontos em restaurantes
 - [Everyday Rewards](https://www.everyday.com.au/): Pontos e descontos na Woolworths e parceiros
 - [Flybuys](https://www.flybuys.com.au/): Pontos e descontos na Coles e parceiros
-- [Half Price](https://www.halfpricecoles.com.au/): Promoções de supermercado
+- [Half Price](https://apps.apple.com/au/app/half-price-grocery-deals/id1453645622): Promoções de supermercado
 - [ShopBack](https://www.shopback.com.au/): Cashback em compras
 - [Uber Eats](https://www.ubereats.com/au): Entrega de comida
 

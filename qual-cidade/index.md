@@ -15,7 +15,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 ### Sydney (SYD · NSW)
 
 - Aluguel de apartamento por semana: A$ 780
-- População: 5,5 mi
+- População: 5,6 mi
 - Máxima em janeiro e julho: 26° · 17°
 - Visto: Grande cidade
 - Emprego: 5/5 · Comunidade brasileira: 5/5
@@ -26,7 +26,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 ### Melbourne (MEL · VIC)
 
 - Aluguel de apartamento por semana: A$ 600
-- População: 5,3 mi
+- População: 5,4 mi
 - Máxima em janeiro e julho: 26° · 14°
 - Visto: Grande cidade
 - Emprego: 5/5 · Comunidade brasileira: 3/5
@@ -37,7 +37,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 ### Brisbane (BNE · QLD)
 
 - Aluguel de apartamento por semana: A$ 660
-- População: 2,7 mi
+- População: 2,8 mi
 - Máxima em janeiro e julho: 30° · 22°
 - Visto: Grande cidade
 - Emprego: 4/5 · Comunidade brasileira: 4/5
@@ -48,7 +48,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 ### Perth (PER · WA)
 
 - Aluguel de apartamento por semana: A$ 700
-- População: 2,3 mi
+- População: 2,5 mi
 - Máxima em janeiro e julho: 31° · 19°
 - Visto: Regional (cat. 2)
 - Emprego: 4/5 · Comunidade brasileira: 3/5
@@ -59,7 +59,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/qual-cidade/
 ### Adelaide (ADL · SA)
 
 - Aluguel de apartamento por semana: A$ 550
-- População: 1,4 mi
+- População: 1,5 mi
 - Máxima em janeiro e julho: 29° · 15°
 - Visto: Regional (cat. 2)
 - Emprego: 3/5 · Comunidade brasileira: 2/5
