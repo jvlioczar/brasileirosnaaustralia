@@ -1,10 +1,10 @@
 # Creators · Brazilians in Australia
 
-> A directory of 575 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
+> A directory of 576 Brazilians making content about life in Australia, by city and content type, plus study agencies, apps, a city comparison and an arrival guide.
 
 URL: https://brasileirosnaaustralia.biblioverse.org/en/
 Other language: https://brasileirosnaaustralia.biblioverse.org/index.md
-Updated 24 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
+Updated 29 December 2026 General information only. It's not a substitute for advice from a registered migration agent (MARA), an accountant or a lawyer.
 
 ## Creators
 
@@ -444,7 +444,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 
 - [Magali Molinari](https://www.instagram.com/magalimolinari_/) @magalimolinari_: Study abroad tips
 
-### City to be confirmed (197)
+### City to be confirmed (198)
 
 - [Agatha Cidreira](https://www.instagram.com/agatha_cidreira/) @agatha_cidreira: Personal
 - [Alex Santos](https://www.instagram.com/alex_ssantos_/) @alex_ssantos_: Personal
@@ -532,6 +532,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Júlia Magrin](https://www.instagram.com/juliamagrinpsi/) @juliamagrinpsi: Work
 - [Juliana Moreira](https://www.instagram.com/juliana.bertolli/) @juliana.bertolli: Personal
 - [Juliana Ridieri](https://www.instagram.com/moveon.aus/) @moveon.aus: Work
+- [Karina Arriagada](https://www.instagram.com/kariarriagada_/) @kariarriagada_: Personal
 - [Kauria Santos](https://www.instagram.com/_kauria/) @_kauria: Personal
 - [Keila Mayara Peixoto](https://www.instagram.com/keilamayara/) @keilamayara: Study abroad tips
 - [Kellen Berkembrock](https://www.instagram.com/kberkembrock/) @kberkembrock: Personal
