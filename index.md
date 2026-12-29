@@ -609,7 +609,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/
 - [Patricia Oguido](https://www.instagram.com/patriciaoguido/) @patriciaoguido: Perfil pessoal
 - [Paula Buch](https://www.instagram.com/paulabuch/) @paulabuch: Perfil pessoal
 - [Paulo Rangel](https://www.instagram.com/_rangelnobre/) @_rangelnobre: Perfil pessoal
-- [Pietra Burga](https://www.instagram.com/_pbugaa_/) @_pbugaa_: Perfil pessoal
+- [Pietra Burga](https://www.instagram.com/_pburgaa_/) @_pburgaa_: Perfil pessoal
 - [Pipo Santos](https://www.instagram.com/pipo_sant0s/) @pipo_sant0s: Trabalho, Fotos e vlogs
 - [Priscila Dalben](https://www.instagram.com/priidalben/) @priidalben: Perfil pessoal
 - [Rafael](https://www.instagram.com/australizando.r/) @australizando.r: Dicas de intercâmbio, Fotos e vlogs

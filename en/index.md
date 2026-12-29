@@ -609,7 +609,7 @@ Link: https://brasileirosnaaustralia.biblioverse.org/en/
 - [Patricia Oguido](https://www.instagram.com/patriciaoguido/) @patriciaoguido: Personal
 - [Paula Buch](https://www.instagram.com/paulabuch/) @paulabuch: Personal
 - [Paulo Rangel](https://www.instagram.com/_rangelnobre/) @_rangelnobre: Personal
-- [Pietra Burga](https://www.instagram.com/_pbugaa_/) @_pbugaa_: Personal
+- [Pietra Burga](https://www.instagram.com/_pburgaa_/) @_pburgaa_: Personal
 - [Pipo Santos](https://www.instagram.com/pipo_sant0s/) @pipo_sant0s: Work, Photos and vlogs
 - [Priscila Dalben](https://www.instagram.com/priidalben/) @priidalben: Personal
 - [Rafael](https://www.instagram.com/australizando.r/) @australizando.r: Study abroad tips, Photos and vlogs
